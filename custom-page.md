@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-27"
+lastupdated: "2026-11-30"
 
 keywords: Custom error page, Cloud Internet Services, Custom page
 
@@ -36,7 +36,7 @@ The following table describes the custom error page types that you can configure
 | **1000 class errors** | Displays a custom page when a 1000-class error occurs. These errors generally indicate that the request couldn't be processed because of a platform or configuration-related condition. |
 | **Basic security challenge** | Displays a security verification page when the basic security protection that is configured for the website challenges a visitor. The visitor might need to complete the verification before proceeding. |
 | **Country challenge** | Displays a challenge page when a country-based challenge configuration applies to a visitor's request. The visitor must complete the security verification before proceeding. |
-| **WAF challenge** | Displays a challenge page when a visitor triggers a WAF rule that issues a challenge. The visitor must complete the verification before proceeding. |
+| **Managed Challenge** | Displays the custom challenge page whenever a supported security rule or feature triggers the **Managed Challenge** action. This page is shared across supported features, including WAF custom rules, WAF managed rules, and rate limiting rules. The same configured page is displayed regardless of which of these features triggered the challenge. |
 | **429 errors** | Displays a custom page when a request exceeds a configured rate limit and is rejected with an HTTP 429 (Too Many Requests) response. The page informs the visitor that the request rate exceeded the permitted limit. |
 | **Defense mode challenge** | Displays a security challenge page when Defense mode is enabled and the challenge applies to a visitor's request. The visitor must complete the presented verification before proceeding. |
 {: caption="Custom error page types" caption-side="bottom"}
@@ -50,7 +50,7 @@ The following examples show which page is used for each event:
 
 *  A request that is denied by an IP address or country blocking configuration uses the **IP country block** page.
 *  A request that is blocked by a WAF rule uses the **WAF block** page.
-*  A request that is challenged by a WAF rule uses the **WAF challenge** page.
+*  A request that is challenged by a security rule that uses the Managed Challenge action uses the **Managed Challenge** page.
 *  A request that is challenged by basic security protection uses the **Basic security challenge** page.
 *  A request that is subject to a country-based challenge uses the **Country challenge** page.
 *  A request that is rejected after it exceeds a rate limit uses the **429 errors** page.
@@ -78,6 +78,7 @@ A challenge page doesn't mean that the request is permanently blocked. The visit
 
 *  Configure the page that corresponds to the security event or error that you want to customize.
 *  A custom page doesn't enable the associated security feature or change the action of a security rule. Configure the relevant security control separately.
+*  For Managed Challenge, supported security features that trigger the Managed Challenge action use the same configured custom page. These features include WAF custom rules, WAF managed rules, and rate limiting rules.
 *  Ensure that the URL that is configured for a custom page is accessible to visitors.
 *  Test each relevant security scenario to confirm that the expected custom page is displayed.
 *  The page that is displayed depends on the event and response that the applicable security control generates.
@@ -145,3 +146,8 @@ If {{site.data.keyword.cis_short_notm}} can't load your site, or you blocked the
 *  Make sure that the minimum page size is greater than 0. You must add content to your page.
 *  Make sure that you are serving the custom error page with a 200 status code.
 *  If the site cannot be loaded, or you have blocked the US in the IP firewall, publishing and previewing the error page does not work.
+
+## Related information
+{: #custom-page-related-info}
+
+For details about configuring the security controls that trigger these events, see the relevant {{site.data.keyword.cis_short_notm}} documentation.
