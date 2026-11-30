@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-11-27"
 
 keywords: Custom error page, Cloud Internet Services, Custom page
 
@@ -12,26 +12,75 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Customizing error pages
+# Custom error pages
 {: #custom-page}
 
-{{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) has a wide range of error codes that allow us to differentiate specific problems. By default, these error pages mention Cloudflare; however, you can customize and brand these error pages. Custom error pages help you to provide a consistent experience for your users, even if a page load error occurs.
+With custom error pages in {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}), you can present a consistent, branded experience when visitors encounter a security challenge, a blocked request, or a supported error while accessing your website.
 {: shortdesc}
 
-Customizable error pages come in two groups:
-
-Challenges
-* Basic security
-* Web Application Firewall
-* IP Firewall (Country block, Country challenge, IP (range) block)
-
-CIS errors
-* 502, 504, and CF 52X errors
-* 10XX errors
-* Errors that are related to `Serve Stale Content`
+By default, error pages mention Cloudflare. Each page type is associated with a particular event or security control. When that event occurs, {{site.data.keyword.cis_short_notm}} displays the custom page that you configured for the corresponding page type instead of the default page.
 
 500, 501, 503, and 505 responses do not trigger custom error pages to avoid breaking specific API endpoints and other web applications. Reserve custom error pages for cases where the origin server can't return a response for the request (520-526 errors).
 {: note}
+
+## Custom error page types
+{: #custom-error-page-types}
+
+The following table describes the custom error page types that you can configure.
+
+| Custom error page | Description |
+| ----------------- | ----------- |
+| **IP country block** | Displays a page when a visitor's request is denied because the visitor's IP address or country matches an IP or country blocking configuration. |
+| **WAF block** | Displays a page when a Web Application Firewall (WAF) rule blocks a request. The page informs the visitor that the site's security policy denied the request. |
+| **500 class errors** | Displays a custom page when a 500-class HTTP server error occurs. These responses indicate that the server encountered an error while processing the request. |
+| **1000 class errors** | Displays a custom page when a 1000-class error occurs. These errors generally indicate that the request couldn't be processed because of a platform or configuration-related condition. |
+| **Basic security challenge** | Displays a security verification page when the basic security protection that is configured for the website challenges a visitor. The visitor might need to complete the verification before proceeding. |
+| **Country challenge** | Displays a challenge page when a country-based challenge configuration applies to a visitor's request. The visitor must complete the security verification before proceeding. |
+| **WAF challenge** | Displays a challenge page when a visitor triggers a WAF rule that issues a challenge. The visitor must complete the verification before proceeding. |
+| **429 errors** | Displays a custom page when a request exceeds a configured rate limit and is rejected with an HTTP 429 (Too Many Requests) response. The page informs the visitor that the request rate exceeded the permitted limit. |
+| **Defense mode challenge** | Displays a security challenge page when Defense mode is enabled and the challenge applies to a visitor's request. The visitor must complete the presented verification before proceeding. |
+{: caption="Custom error page types" caption-side="bottom"}
+
+## How custom error pages are selected
+{: #custom-page-selection}
+
+{{site.data.keyword.cis_short_notm}} selects the custom page based on the security event or error response that is generated for the request. The action or protection mechanism that handles the request determines the page type.
+
+The following examples show which page is used for each event:
+
+*  A request that is denied by an IP address or country blocking configuration uses the **IP country block** page.
+*  A request that is blocked by a WAF rule uses the **WAF block** page.
+*  A request that is challenged by a WAF rule uses the **WAF challenge** page.
+*  A request that is challenged by basic security protection uses the **Basic security challenge** page.
+*  A request that is subject to a country-based challenge uses the **Country challenge** page.
+*  A request that is rejected after it exceeds a rate limit uses the **429 errors** page.
+*  A supported 500-class or 1000-class error uses the corresponding error page.
+*  A request that is challenged while Defense mode is enabled uses the **Defense mode challenge** page.
+
+## Challenge pages, block pages, and error pages
+{: #custom-page-challenge-block-error}
+
+Custom error pages serve different purposes depending on the outcome of the request:
+
+Challenge pages
+:   Displayed when a security control requires the visitor to complete a verification step before proceeding.
+
+Block pages
+:   Displayed when a security rule or blocking configuration denies the request.
+
+Error pages
+:   Displayed when the request results in a supported HTTP or platform error.
+
+A challenge page doesn't mean that the request is permanently blocked. The visitor can proceed after successfully completing the required verification. A block page or error page communicates that the request was denied or couldn't be processed.
+
+## Configuration considerations
+{: #custom-page-config-considerations}
+
+*  Configure the page that corresponds to the security event or error that you want to customize.
+*  A custom page doesn't enable the associated security feature or change the action of a security rule. Configure the relevant security control separately.
+*  Ensure that the URL that is configured for a custom page is accessible to visitors.
+*  Test each relevant security scenario to confirm that the expected custom page is displayed.
+*  The page that is displayed depends on the event and response that the applicable security control generates.
 
 ## Custom error template
 {: #custom-error-template}
