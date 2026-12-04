@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a {{site.data.keyword.cis_short_notm}} instance
+# Deleting a {{site.data.keyword.cis_short_notm}} instance from {{site.data.keyword.cloud_notm}}
 {: #cis-delete-instance}
 
-Removing your domain cancels all active subscriptions, which will not be refunded per our billing policy. If you add this domain back, you must re-purchase all subscriptions. Removing your domain does not change your domain registration.
+Learn how to remove a {{site.data.keyword.cis_short_notm}} instance from {{site.data.keyword.cloud_notm}}, cancel active subscriptions, and update DNS settings to avoid errors. Removing your domain cancels all active subscriptions, which will not be refunded per our billing policy. If you add this domain back, you must re-purchase all subscriptions. Removing your domain does not change your domain registration.
 {: shortdesc}
 
 ## Before you begin

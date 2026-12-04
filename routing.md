@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-07-04"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords: Smart Routing Route connections, routing decisions, Eliminate excess latency
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Smart routing and tiered caching
+# Smart routing and tiered caching in {{site.data.keyword.cis_short_notm}}
 {: #cis-routing}
 
-Reduce excess latency by optimizing routing decisions across the global internet by using real-time network data. On average, this technique can reduce internet latency by 30% and connection errors by 27%.
+Improve internet performance by using smart routing and tiered caching to reduce latency by up to 30% and connection errors by 27% with {{site.data.keyword.cloud_notm}}. Reduce excess latency by optimizing routing decisions across the global internet by using real-time network data. On average, this technique can reduce internet latency by 30% and connection errors by 27%.
 {: shortdesc}
 
 ## Smart Routing

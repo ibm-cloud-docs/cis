@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 keywords: firewall rule actions
 
 subcollection: cis
@@ -11,13 +11,13 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Assigning firewall rule actions
+# Configuring firewall rule actions in {{site.data.keyword.cis_short_notm}}
 {: #actions}
 
 Firewall rules are deprecated. CIS moved existing firewall rules to WAF custom rules. For more information on this change, see [Migrating to custom rules](/docs/cis?topic=cis-migrating-to-custom-rules).
 {: deprecated}
 
-Firewall rule actions tell {{site.data.keyword.cis_short_notm}} how to respond to requests that match the criteria you define.
+Learn how to assign actions to firewall rules in {{site.data.keyword.cloud_notm}} to control requests that match your defined criteria.
 {: shortdesc}
 
 For lightweight firewall rules, go to **Security > IP firewall**, which contains IP rules, User Agent rules, and Domain Lockdown rules. Firewall rules are based on IP address, IP address range, Autonomous System Number (ASN), or country/region.

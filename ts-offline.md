@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,6 +17,9 @@ content-type: troubleshoot
 # Why is my website offline?
 {: #troubleshooting-cis-website-offline}
 {: troubleshoot}
+
+Resolve errors 521, 522, or 523 when {{site.data.keyword.cis_full}} can't connect to your origin server. Learn how to allowlist {{site.data.keyword.cis_short_notm}} IP addresses.
+{: shortdesc}
 
 Here is what you might see: `IBM CIS can't connect to the origin server (error 521, 522, 523)`.
 

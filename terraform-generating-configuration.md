@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-05-08"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Generating configurations with Terraform
+# Generating {{site.data.keyword.cis_short_notm}} configurations with Terraform
 {: #terraform-generating-configuration}
+
+Learn how to use Terraform to generate configurations for {{site.data.keyword.cloud_notm}} resources, including {{site.data.keyword.cis_short_notm}}, by defining import blocks and using the Terraform plan.
+{: shortdesc}
 
 Terraform can generate code for the resources you define in `import` blocks that do not already exist in your configuration.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-02-06"
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud Internet Services, IBM CIS application, CIS
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring your name servers with the registrar or existing DNS provider
+# Delegating your domain to {{site.data.keyword.cis_full_notm}}
 {: #name-servers} 
+
+Learn how to configure your name servers with your registrar or existing DNS provider to start using {{site.data.keyword.cis_full}}.
+{: shortdesc}
 
 To begin receiving the benefits of {{site.data.keyword.cis_short_notm}}, you must delegate your domain to {{site.data.keyword.cis_short_notm}}. To delegate a domain, create an NS record with the name servers provided by {{site.data.keyword.cis_short_notm}} at your domain's registrar or existing DNS provider. If you are unsure of who the registrar is for your domain, you can look it up at [lookup.icann.org](https://lookup.icann.org/en){: external}.
 

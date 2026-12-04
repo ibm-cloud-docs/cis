@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-07-15"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud, observability
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About custom lists
+# About custom lists in {{site.data.keyword.cis_short_notm}}
 {: #custom-lists}
 
-Custom lists in CIS allow you to group related data—such as IP addresses, hostnames, or Autonomous System Numbers (ASNs) into named collections that can be reused across multiple rule expressions. These lists simplify management, improve rule clarity, and provide a more scalable way to control access and filtering.
+Learn how custom lists in {{site.data.keyword.cis_full}} simplify security rule management by grouping related data into reusable collections. Custom lists in CIS allow you to group related data—such as IP addresses, hostnames, or Autonomous System Numbers (ASNs) into named collections that can be reused across multiple rule expressions. These lists simplify management, improve rule clarity, and provide a more scalable way to control access and filtering.
 {: shortdesc}
 
 ## What are custom lists?

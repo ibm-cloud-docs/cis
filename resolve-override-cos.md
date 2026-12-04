@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2020
-lastupdated: "2020-07-07"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords: resolve override, Cloud Object Storage, bucket resource
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using resolve override with Cloud Object Storage
+# Configuring resolve override for Cloud Object Storage in {{site.data.keyword.cis_short_notm}}
 {: #resolve-override-cos}
 
-The following use case makes the request matching the page rule resolve to a COS bucket resource.
+Learn how to use resolve override with Cloud Object Storage, including prerequisites, creating page rules, and editing or deleting existing rules. The following use case makes the request matching the page rule resolve to a COS bucket resource.
 {: shortdesc}
 
 ## Prerequisites

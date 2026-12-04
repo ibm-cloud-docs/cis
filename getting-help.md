@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: support case IBM Cloud development teams support case
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Getting help and support for {{site.data.keyword.cis_short_notm}}
 {: #gettinghelp}
 
-If you experience an issue or have questions when using {{site.data.keyword.cis_short_notm}}, you can use the following resources before you open a support case.
+Find resources to help you troubleshoot and resolve issues with {{site.data.keyword.cis_full}} before opening a support case.
 {: shortdesc}
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.

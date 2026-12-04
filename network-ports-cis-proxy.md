@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Network port support for the CIS proxy
+# Network port support for the {{site.data.keyword.cis_short_notm}} proxy
 {: #support-network-ports}
 
-Network ports control how the CIS proxy handles traffic for your domain and which services can be accessed.
+Learn how to control traffic handling and access services using network ports with the {{site.data.keyword.cis_full}} proxy, including supported ports and custom rules.
 {: shortdesc}
 
 ## Supported ports for proxied traffic

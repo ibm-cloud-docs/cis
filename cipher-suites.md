@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-04-29"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up cipher suites
+# Configuring cipher suites for secure network connections
 {: #set-up-cipher-suites}
 
-Cipher suites are a combination of algorithms and protocols that help to secure network connections during the TLS handshake. {{site.data.keyword.cis_full}} secures network connections by using edge and origin cipher suites.
+Learn how to set up cipher suites in {{site.data.keyword.cis_full}} to secure network connections during the TLS handshake using edge and origin cipher suites. {{site.data.keyword.cis_full}} secures network connections by using edge and origin cipher suites.
 {: shortdesc}
 
 ## Edge cipher suites

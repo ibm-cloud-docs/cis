@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-29"
+lastupdated: "2026-12-04"
 
 keywords: range application, use cases, tls encryption, global tcp proxy
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About Range applications
+# About Range applications for TCP and UDP services in {{site.data.keyword.cis_short_notm}}
 {: #about-cis-range}
 
-Range applications extend DDoS protection, TLS encryption, and custom rule policies to TCP and UDP services, not just traditional HTTP/HTTPS traffic. These apps secure your TCP-based services beyond just web traffic and provide comprehensive security and performance benefits within IBM Cloud CIS.
+Extend DDoS protection and TLS encryption to TCP and UDP services with {{site.data.keyword.cis_full}} Range applications for non-HTTP applications. These apps secure your TCP-based services beyond just web traffic and provide comprehensive security and performance benefits within IBM Cloud CIS.
 {: shortdesc}
 
 ## Range application use cases

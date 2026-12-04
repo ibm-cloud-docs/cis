@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2025
-lastupdated: "2025-07-07"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: plans, enterprise essential, enterprise advanced, enterprise premier, standard next
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Transitioning to updated plans
+# Transitioning to updated {{site.data.keyword.cis_full_notm}} plans
 {: #transition-plans}
 
-Although the transition to updated {{site.data.keyword.cis_full}} plans began in 2023, some users are still on the original plans. This topic remains available to assist users who have not yet migrated.
+Learn how to transition from original {{site.data.keyword.cis_full}} plans to updated plans, including Standard Next and enterprise tier plans. Although the transition to updated {{site.data.keyword.cis_full}} plans began in 2023, some users are still on the original plans. This topic remains available to assist users who have not yet migrated.
 {: shortdesc}
 
 Migrating from one plan to another is considered a modification of an existing resource, not a deletion or creation of a resource.
@@ -62,7 +62,6 @@ To migrate from the Standard plan to the Standard Next plan:
 {: #transitioning-enterprise-plans}
 
 As of 31 August 2023, the original {{site.data.keyword.cis_short_notm}} Enterprise Package, Enterprise GLB, and Enterprise Security plans are no longer available for new instances. All new instances created on or after this date use one of the new Enterprise Tier plans.
-{: shortdesc}
 
 The Enterprise Tier plans adopt a more flexible, metered pricing model, lowering base costs compared to legacy Enterprise plans. The following table summarizes key features of the new plans.
 

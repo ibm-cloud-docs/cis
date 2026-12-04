@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-24"
+lastupdated: "2026-12-04"
 
 keywords: Helpful tools, whois, IPv4, HAR
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Helpful tools for managing your CIS deployment
+# Helpful tools for managing your {{site.data.keyword.cis_short_notm}} deployment
 {: #helpful-tools-for-managing-your-cis-deployment}
 
-Some public-domain Unix system administration tools can help you manage your {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) deployment.
+Discover public-domain UNIX system administration tools and commercial tools that can help you manage your {{site.data.keyword.cis_full}} deployment.
 {: shortdesc}
 
 ## Sysadmin tools

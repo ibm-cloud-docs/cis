@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -16,10 +16,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service dependency map for IBM Cloud Internet Services
+# Service dependencies for {{site.data.keyword.cis_short_notm}}
 {: #service-dependencies}
 
-If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
+Learn about the service dependency map for {{site.data.keyword.cis_full}} and how dependent services impact its functionality. If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
 {: shortdesc}
 
 Critical

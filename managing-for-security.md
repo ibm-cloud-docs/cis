@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: security, best practices, waf, owasp
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing {{site.data.keyword.cis_short_notm}} for optimal security
+# Optimizing your {{site.data.keyword.cis_short_notm}} deployment for security
 {: #manage-your-ibm-cis-for-optimal-security}
 
-The {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) security settings include safe defaults that are designed to avoid false positives and negative influence on your traffic. However, these safe default settings do not provide the best security posture for every customer. Follow these steps to make sure that your {{site.data.keyword.cis_short_notm}} account is configured in a safe and secure way.
+Learn how to configure {{site.data.keyword.cis_full}} for optimal security by adjusting safe default settings and following best practices to protect your applications. The {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) security settings include safe defaults that are designed to avoid false positives and negative influence on your traffic. However, these safe default settings do not provide the best security posture for every customer. Follow these steps to make sure that your {{site.data.keyword.cis_short_notm}} account is configured in a safe and secure way.
 {: shortdesc}
 
 ## Best practice 1: Secure your origin IP addresses

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-07-18"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Authenticated origin pull
+# Authenticated origin pull in {{site.data.keyword.cis_short_notm}}
 {: #authenticated-origin-pull}
 
-Authenticated Origin Pull is a security feature that helps ensure secure communication between the {{site.data.keyword.cis_full}} and your origin server. It uses mutual TLS (mTLS) to authenticate both the CIS and the origin server, which allows only requests from the trusted {{site.data.keyword.cis_full}} to access your server. This setup protects your origin server from unauthorized access and enhances the overall security of your web applications.
+Enhance security between {{site.data.keyword.cis_full}} and your origin server with authenticated origin pull, using mutual TLS to authenticate requests. It uses mutual TLS (mTLS) to authenticate both the CIS and the origin server, which allows only requests from the trusted {{site.data.keyword.cis_full}} to access your server. This setup protects your origin server from unauthorized access and enhances the overall security of your web applications.
 {: shortdesc}
 
 Origin web servers validate that a web request came from {{site.data.keyword.cis_full}} through authenticated origin pulls. {{site.data.keyword.cis_short_notm}} uses TLS client certificate authentication, a feature that is supported by most web servers to present a {{site.data.keyword.cis_short_notm}} certificate when it establishes a connection between {{site.data.keyword.cis_short_notm}} and the origin web server. By validating this certificate at your origin web server, access is limited to {{site.data.keyword.cis_short_notm}} connections.

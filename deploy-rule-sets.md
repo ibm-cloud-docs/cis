@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying managed rulesets
+# Deploying managed rulesets in {{site.data.keyword.cis_short_notm}}
 {: #deploying-rule-sets}
 
-You can deploy managed rulesets at the zone or instance level by using the CLI, API, or Terraform.
+Learn how to deploy managed rulesets at the zone or instance level using the CLI, API, or Terraform on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 You can deploy a managed ruleset with customized behavior (changes that are executed in addition to the default configuration) by overriding it. For more information, see [Overriding managed rulesets](/docs/cis?topic=cis-overriding-rulesets&interface=cli).

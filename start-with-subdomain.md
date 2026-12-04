@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud Internet Services, subdomain, CNAME
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting {{site.data.keyword.cis_short_notm}} running with a new subdomain
+# Getting started with {{site.data.keyword.cis_short_notm}} on a new subdomain
 {: #get-started-new-subdomain}
 
-Follow these steps to practice using {{site.data.keyword.cis_short_notm}} with a subdomain or CNAME. This example uses the GoDaddy domain registrar. Your case might be different, depending on which registrar you use.
+Learn how to configure {{site.data.keyword.cis_short_notm}} with a subdomain or CNAME using the {{site.data.keyword.cloud_notm}} console, with an example using GoDaddy domain registrar. Your case might be different, depending on which registrar you use.
 {: shortdesc}
 
 1. Deploy a {{site.data.keyword.cis_short_notm}} instance by using the {{site.data.keyword.cloud_notm}} console or API.

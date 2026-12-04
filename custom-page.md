@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 keywords: Custom error page, Cloud Internet Services, Custom page
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Custom error pages
+# Custom error pages in {{site.data.keyword.cis_short_notm}}
 {: #custom-page}
 
-With custom error pages in {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}), you can present a consistent, branded experience when visitors encounter a security challenge, a blocked request, or a supported error while accessing your website.
+Learn how to create a consistent, branded experience for visitors encountering security challenges or errors with custom error pages in {{site.data.keyword.cloud_notm}}. With custom error pages in {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}), you can present a consistent, branded experience when visitors encounter a security challenge, a blocked request, or a supported error while accessing your website.
 {: shortdesc}
 
 By default, error pages mention Cloudflare. Each page type is associated with a particular event or security control. When that event occurs, {{site.data.keyword.cis_short_notm}} displays the custom page that you configured for the corresponding page type instead of the default page.

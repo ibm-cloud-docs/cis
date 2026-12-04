@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-04"
 
 subcollection: cis
 
@@ -10,13 +10,13 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using fields, functions, and expressions
+# Defining firewall rules with fields and expressions in {{site.data.keyword.cis_short_notm}}
 {: #fields-and-expressions}
 
 Firewall rules are deprecated. CIS moved existing firewall rules to WAF custom rules. For more information on this change, see [Migrating to custom rules](/docs/cis?topic=cis-migrating-to-custom-rules).
 {: deprecated}
 
-Along with actions, fields and expressions are the building blocks of firewall rules. These two elements work together when defining the criteria to use when a firewall rule is matched.
+Learn how to use fields and expressions to define firewall rules in {{site.data.keyword.cloud_notm}}, including available fields and their usage. These two elements work together when defining the criteria to use when a firewall rule is matched.
 {: shortdesc}
 
 ## Fields

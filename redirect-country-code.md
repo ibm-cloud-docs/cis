@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-11-06"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Redirecting country code response
+# Redirecting responses based on visitor country code in {{site.data.keyword.cis_short_notm}}
 {: #redirect-country-code}
 
-This example illustrates how to redirect a response based on the country code in the header of a visitor.
+Learn how to redirect a response based on a visitor's country code in {{site.data.keyword.cis_short_notm}} edge functions. This example includes a code snippet.
 {: shortdesc}
 
 ```js

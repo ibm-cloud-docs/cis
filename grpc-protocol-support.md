@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-02-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# gRPC protocol support
+# gRPC protocol support in {{site.data.keyword.cis_short_notm}}
 {: #grpc-protocol-support}
 
-gRPC (gRPC Remote Procedure Call) is an open source framework that allows applications to communicate efficiently and reliably. It enables the creation of compact, high-performance APIs that reduce bandwidth usage, lower latency, and support scalable service-to-service communication.
+Learn how to enable gRPC protocol support on {{site.data.keyword.cloud_notm}} for efficient and reliable service-to-service communication, reducing bandwidth usage and latency. gRPC (gRPC Remote Procedure Call) is an open source framework that allows applications to communicate efficiently and reliably. It enables the creation of compact, high-performance APIs that reduce bandwidth usage, lower latency, and support scalable service-to-service communication.
 {: shortdesc}
 
 ## gRPC features

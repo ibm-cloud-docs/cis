@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: ddos, distributed denial of service, attack concepts, application layer attacks 
 subcollection: cis
@@ -11,10 +11,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# DDoS attack concepts
+# DDoS attack concepts in {{site.data.keyword.cis_short_notm}}
 {: #ddos-attack-concepts}
 
-Distributed Denial of Service (DDoS) attacks are among the most common types of internet attacks that your website or host can encounter.
+Learn about distributed denial of service (DDoS) attacks, their types, and how {{site.data.keyword.cloud_notm}} mitigates network-level and application-level attacks. Distributed Denial of Service (DDoS) attacks are among the most common types of internet attacks that your website or host can encounter.
 {: shortdesc}
 
 A distributed denial of service (DDoS) attack is a malicious attempt to disrupt normal traffic of a server, service, or network by overwhelming the target or its surrounding infrastructure with a flood of internet traffic. DDoS attacks achieve effectiveness by utilizing many compromised computer systems as sources of attack traffic. Exploited machines can include computers and other networked resources such as IoT devices. From a high level, a DDoS attack is like a traffic jam that is clogging up a highway, preventing regular traffic from arriving at its destination.

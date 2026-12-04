@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-11-22"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords: instant logs, logs
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using the Instant Logs feature
+# Accessing live traffic data with Instant Logs in {{site.data.keyword.cis_short_notm}}
 {: #instant-logs-feature}
 
-Enterprise accounts can use the Instant Logs feature to access a live stream of the traffic for their domain from the API or CLI. By watching the data in real time, you can investigate an attack, troubleshoot, debug, or test changes that are made to your network. Instant Logs is lightweight and does not require any extra setup.
+Use the Instant Logs feature to access a live stream of traffic for your domain from the API or CLI, and troubleshoot or debug your network in real time. By watching the data in real time, you can investigate an attack, troubleshoot, debug, or test changes that are made to your network. Instant Logs is lightweight and does not require any extra setup.
 {: shortdesc}
 
 ## Creating Instant Logs from the CLI

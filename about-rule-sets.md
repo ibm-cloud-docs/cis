@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-04"
+lastupdated: "2026-12-04"
 
 keywords: rulesets, entrypoint, phase
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About rulesets
+# About rulesets in {{site.data.keyword.cis_short_notm}}
 {: #about-rule-sets}
 
-You can use the {{site.data.keyword.cis_short_notm}} Ruleset Engine feature suite to create and deploy rules and rulesets in {{site.data.keyword.cis_short_notm}} with the same basic syntax.
+Learn about the {{site.data.keyword.cis_short_notm}} Ruleset Engine feature suite and how to create and deploy rules and rulesets in {{site.data.keyword.cis_short_notm}} with the same basic syntax.
 {: shortdesc}
 
 ## Main features

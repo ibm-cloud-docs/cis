@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-11-13"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding business continuity and disaster recovery for CIS
+# Business continuity and disaster recovery for {{site.data.keyword.cis_short_notm}}
 {: #bc-dr}
 
-[Disaster recovery](#x2113280){: term} involves a set of policies, tools, and procedures for returning a system, an application, or an entire data center to full operation after a catastrophic interruption. It includes procedures for copying and storing an installed system's essential data in a secure location, and for recovering that data to restore normalcy of operation.
+Learn about {{site.data.keyword.cloud_notm}}'s business continuity and disaster recovery strategies for {{site.data.keyword.cis_short_notm}}, including data backup and recovery objectives to minimize downtime. [Disaster recovery](#x2113280){: term} involves a set of policies, tools, and procedures for returning a system, an application, or an entire data center to full operation after a catastrophic interruption. It includes procedures for copying and storing an installed system's essential data in a secure location, and for recovering that data to restore normalcy of operation.
 {: shortdesc}
 
 ## Responsibilities

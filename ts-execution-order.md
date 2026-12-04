@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,6 +17,9 @@ content-type: troubleshoot
 # Why is my rule not working?
 {: #order-of-execution}
 {: troubleshoot}
+
+Resolve issues with {{site.data.keyword.cis_short_notm}} rules not executing as expected by checking the execution order and adjusting your rule configuration accordingly.
+{: shortdesc}
 
 You have a rule that should execute, but it isn't working.
 {: tsSymptoms}

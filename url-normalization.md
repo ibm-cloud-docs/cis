@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-02-24"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# URL normalization
+# URL normalization in {{site.data.keyword.cis_short_notm}}
 {: #url-normalization}
 
-URL normalization modifies the URLs of incoming requests so that they conform to a consistent formatting standard.
+Learn how URL normalization in {{site.data.keyword.cis_short_notm}} modifies incoming request URLs to conform to a consistent formatting standard, ensuring correct triggering of rules.
+{: shortdesc}
 
 When you enable URL normalization, all incoming URLs are normalized before they pass to subsequent global network features that accept a URL input. Rule expressions that filter traffic based on URLs will then trigger correctly, regardless of the format of the incoming URL. If you turn off URL normalization, CIS forwards the URL to the origin in its original form.
 

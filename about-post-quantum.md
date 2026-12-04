@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About post-quantum cryptography
+# Post-quantum cryptography in {{site.data.keyword.cis_short_notm}}
 {: #cis-pqc-overview}
+
+Learn about post-quantum cryptography and how {{site.data.keyword.cloud_notm}} secures data with TLS 1.3 and hybrid key agreement to protect against quantum attacks.
+{: shortdesc}
 
 Post‑quantum cryptography (PQC) is cryptographic mechanisms that are designed to remain secure against adversaries equipped with large‑scale quantum computers. These algorithms aim to protect encrypted data against future attacks that might break the widely used public‑key cryptography.
 

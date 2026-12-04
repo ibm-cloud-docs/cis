@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-02-26"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Handling false positives in managed rules
+# Resolving false positives in managed rules
 {: #handling-false-positives-managed-rules}
+
+Learn how to handle false positives caused by managed rules in {{site.data.keyword.cloud_notm}} by adding exceptions, adjusting OWASP rulesets, or disabling specific rules.
+{: shortdesc}
 
 If you encounter a false positive caused by a managed rule, take one of the following steps.
 

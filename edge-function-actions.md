@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-07-29"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: edge functions
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using Edge function actions and triggers
+# Configuring edge function actions and triggers in {{site.data.keyword.cis_short_notm}}
 {: #edge-functions-actions}
 
-Edge functions consist of two main components: actions and triggers. Actions are JavaScript files that define logic to be run at the edge. Triggers are routing rules based on URLs that define when and under what circumstances those actions should run. Triggers connect specific request patterns (like domains and paths) to the appropriate actions. Without an associated trigger, an action won't impact traffic.
+Learn how to use edge function actions and triggers to run custom JavaScript logic at the edge, controlling traffic with routing rules based on URLs and patterns. Edge functions consist of two main components: actions and triggers. Actions are JavaScript files that define logic to be run at the edge. Triggers are routing rules based on URLs that define when and under what circumstances those actions should run. Triggers connect specific request patterns (like domains and paths) to the appropriate actions. Without an associated trigger, an action won't impact traffic.
 {: shortdesc}
 
 ## Edge function actions

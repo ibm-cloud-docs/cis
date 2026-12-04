@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Querying basics
+# Querying basics for GraphQL metrics
 {: #querying-basics}
 
-There are several basic aspects of querying with GraphQL for metrics collection.
+Learn the fundamental aspects of querying with GraphQL for metrics collection on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 ## Structure of a GraphQL query

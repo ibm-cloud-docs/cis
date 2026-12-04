@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-24"
+lastupdated: "2026-12-04"
 
 keywords: leaked credentials, compromised credentials, credential detection, credential stuffing
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Checking for leaked credentials
+# Detecting leaked credentials in {{site.data.keyword.cis_short_notm}}
 {: #leaked-credential-checks}
 
-Enterprise accounts can configure {{site.data.keyword.cis_full_notm}} to check incoming authentication requests for username and password pairs that are known to have been compromised. You can define expressions that identify the username and password fields in your application's login requests.
+Configure {{site.data.keyword.cis_full}} to check incoming authentication requests for compromised username and password pairs, and define expressions to act on them. You can define expressions that identify the username and password fields in your application's login requests.
 {: shortdesc}
 
 Unlike the [Exposed Credentials Check ruleset](/docs/cis?topic=cis-exposed-credentials-check-ruleset), leaked credential checks allow you to define which fields in your own login requests are checked.

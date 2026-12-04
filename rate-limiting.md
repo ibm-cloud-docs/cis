@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-06-18"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,13 +12,13 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring rate limiting
+# Configuring rate limiting for {{site.data.keyword.cis_full_notm}}
 {: #cis-rate-limiting}
 
 The _previous_ version of rate-limiting rules is deprecated. Active rules from the previous version will no longer function.
 {: deprecated}
 
-Rate limiting (Enterprise plan only) protects against denial-of-service attacks, brute-force login attempts, and other types of abusive behavior targeting the application layer.
+Protect your application layer from denial-of-service attacks and brute-force login attempts with rate limiting on {{site.data.keyword.cis_full}}.
 {: shortdesc}
 
 ## Creating a custom rate limiting rule in the console

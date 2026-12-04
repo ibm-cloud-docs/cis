@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,13 +12,13 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating, editing, and deleting firewall rules
+# Configuring firewall rules in {{site.data.keyword.cis_full_notm}}
 {: #about-firewall-rules}
 
 Firewall rules are deprecated. CIS moved existing firewall rules to WAF custom rules. For more information on this change, see [Migrating to custom rules](/docs/cis?topic=cis-migrating-to-custom-rules).
 {: deprecated}
 
-{{site.data.keyword.cis_full}} firewall rules offer power and flexibility by targeting HTTP traffic and applying custom criteria to block, challenge, log, or allow certain requests.
+Learn how to create, edit, and delete firewall rules on {{site.data.keyword.cis_full}} to control HTTP traffic and apply custom criteria. {{site.data.keyword.cis_full}} firewall rules offer power and flexibility by targeting HTTP traffic and applying custom criteria to block, challenge, log, or allow certain requests.
 {: shortdesc}
 
 You can create many types of firewall rules. However, the number of active rules on your site is limited by your customer plan. For more information on entitlements, see [Comparing CIS plans](/docs/cis?topic=cis-cis-plan-comparison).

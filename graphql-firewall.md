@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-17"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Querying firewall events with GraphQL
+# Querying firewall events with GraphQL in {{site.data.keyword.cis_short_notm}}
 {: #graphql-firewall-events-example}
 
-This example uses the GraphQL Analytics API to query for firewall events over a specified time period.
+Learn how to use the GraphQL analytics API to query firewall events over a specified time period on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 The following API call requests Firewall Events over a one-hour period, and outputs the requested fields. Be sure to replace `CIS_DOMAIN_ID` with your domain ID and API token, and adjust the `datetime_geg` and `datetime_leq` values to meet your needs.

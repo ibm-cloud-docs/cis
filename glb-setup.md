@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating global load balancers
+# Creating global load balancers for high availability in {{site.data.keyword.cis_short_notm}}
 {: #configure-glb}
+
+Improve application reliability and scalability with {{site.data.keyword.cis_full}} global load balancers, distributing user traffic across multiple locations.
+{: shortdesc}
 
 If you have an e-commerce website or host an application that must remain accessible, you're likely concerned about its availability and performance.{: shortdesc}
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-01-14"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -11,8 +11,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# DNS resolution in partial (CNAME) configuration
+# DNS resolution in partial CNAME configurations in {{site.data.keyword.cis_short_notm}}
 {: #dns-resolution-in-cname-config}
+
+Learn how {{site.data.keyword.cis_full}} handles DNS resolution in partial CNAME configurations, including record checks and resolution paths.
+{: shortdesc}
  
 In a partial (CNAME) configuration, {{site.data.keyword.cis_short_notm}} handles DNS records a bit differently from full zones to internally resolve the origin server where proxied HTTP requests are sent to.
 

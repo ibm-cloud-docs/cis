@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: Web Application Firewall Concepts, web application firewall
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Web Application Firewall protection
+# Web Application Firewall protection in {{site.data.keyword.cis_short_notm}}
 {: #waf-q-and-a}
 
-A Web Application Firewall (WAF) protects web applications by filtering and monitoring HTTP traffic between the application and the internet. As a Layer-7 defense in the [OSI model](https://en.wikipedia.org/wiki/OSI_model){: external}, it targets threats at the application layer, such as cross-site forgery, cross-site scripting (XSS), file inclusion, and SQL injection.
+Learn how {{site.data.keyword.cloud_notm}} web application firewall (WAF) protects your web applications by filtering and monitoring HTTP traffic, shielding against threats. As a Layer-7 defense in the [OSI model](https://en.wikipedia.org/wiki/OSI_model){: external}, it targets threats at the application layer, such as cross-site forgery, cross-site scripting (XSS), file inclusion, and SQL injection.
 {: shortdesc}
 
 Unlike a traditional proxy that handles outgoing client traffic, a WAF functions as a reverse proxy, inspecting incoming traffic before it reaches the server. This setup blocks malicious requests and shields the application from direct exposure to the internet.

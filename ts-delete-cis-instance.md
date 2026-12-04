@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-07-17"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Why can't I delete my {{site.data.keyword.cis_short_notm}} instance?
 {: #delete-instance}
 
-When you want to delete an instance of {{site.data.keyword.cis_short_notm}}, sometimes the delete operation doesn't work.
+Learn how to resolve issues when deleting a {{site.data.keyword.cis_short_notm}} instance in {{site.data.keyword.cloud_notm}}, including removing attached domains and global load balancers.
 {: shortdesc}
 
 You attempted to delete your {{site.data.keyword.cis_short_notm}} instance, but it failed.

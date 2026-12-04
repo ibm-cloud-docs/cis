@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-02-26"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Domain settings
+# Domain settings in {{site.data.keyword.cis_short_notm}}
 {: #domain-settings-cis}
+
+Learn how to secure, deliver, and manage your domain at the edge with {{site.data.keyword.cloud_notm}} domain settings, including DNS, TLS, and security features.
+{: shortdesc}
 
 Domain settings define how a domain is secured, delivered, and managed at the edge. When you onboard a domain and delegate traffic to CIS name servers, inbound requests are processed at the CIS edge before being forwarded to the origin.
 

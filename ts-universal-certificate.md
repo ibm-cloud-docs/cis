@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-05-07"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -16,7 +16,7 @@ subcollection: cis
 {: #troubleshooting-universal-certificate}
 {: troubleshoot}
 
-You might encounter issues where a Universal Certificate remains in a Pending Validation state, leading to SSL errors.
+Resolve issues with universal certificates remaining in pending validation state, causing SSL errors, by checking certificate status and validating CAA records.
 {: shortdesc}
 
 You encounter SSL errors, such as:
@@ -46,4 +46,3 @@ To resolve this issue, follow these steps:
    {: note}
 
 If the issue persists after CAA validation, [contact IBM Support](/docs/cis?topic=cis-gettinghelp) for further troubleshooting.
-

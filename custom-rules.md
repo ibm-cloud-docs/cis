@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-21"
+lastupdated: "2026-12-04"
 
 keywords: custom rules, rulesets, waf, firewall rules
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About WAF custom rules
+# About WAF custom rules in {{site.data.keyword.cis_short_notm}}
 {: #custom-rules-overview}
 
-Use the WAF custom rules feature to control incoming traffic by filtering requests to a domain. You can perform actions such as **Block** or **Managed challenge** on incoming requests according to the rules you define.
+Use WAF custom rules to filter incoming requests to a domain and perform actions like block or managed challenge based on defined rules. You can perform actions such as **Block** or **Managed challenge** on incoming requests according to the rules you define.
 {: shortdesc}
 
 Like other rules evaluated by the Ruleset Engine, WAF custom rules require the following basic parameters:

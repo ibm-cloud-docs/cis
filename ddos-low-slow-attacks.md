@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-02-13"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Protecting against low and slow DDoS attacks
+# Mitigating low and slow DDoS attacks in {{site.data.keyword.cis_short_notm}}
 {: #ddos-low-slow-attacks}
 
-A [low and slow DDoS attack](https://www.cloudflare.com/learning/ddos/ddos-low-and-slow-attack/){: external} is typically a non-volumetric attack in which an attacker sends a small number of HTTP requests at a very slow rate. These attacks are designed to avoid detection while gradually exhausting server resources.
+Learn how to protect your {{site.data.keyword.cloud_notm}} resources against low and slow DDoS attacks using HTTP reverse proxy and {{site.data.keyword.cis_short_notm}} services. A [low and slow DDoS attack](https://www.cloudflare.com/learning/ddos/ddos-low-and-slow-attack/){: external} is typically a non-volumetric attack in which an attacker sends a small number of HTTP requests at a very slow rate. These attacks are designed to avoid detection while gradually exhausting server resources.
 {: shortdesc}
 
 [Slowloris](https://www.cloudflare.com/learning/ddos/ddos-attack-tools/slowloris/){: external} is a common type of low and slow attack. In a Slowloris attack, the attacker establishes multiple [TCP connections](/docs/cis?topic=cis-tcp-concepts) to the target server by using HTTP or HTTPS. Instead of completing the HTTP request, the attacker sends incomplete HTTP header lines. The server waits for the request to complete and keeps the connection open.

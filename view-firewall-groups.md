@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-02-20"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing firewall event groups
+# Analyzing firewall events by group
 {: #view-firewall-groups}
 
-If you have a large amount of firewall events, you might want to view the overall count of events based on different groupings. This example shows looking at firewall events per country in 15 minute groupings.
+Learn how to view and analyze firewall events in groups, such as by country or time intervals, to better understand your security data. If you have a large amount of firewall events, you might want to view the overall count of events based on different groupings. This example shows looking at firewall events per country in 15 minute groupings.
 {: shortdesc}
 
 The API call looks like:

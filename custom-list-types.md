@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-07-15"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: custom lists
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Custom list types
+# Custom list types in {{site.data.keyword.cis_short_notm}}
 {: #custom-list-types}
+
+Learn about custom list types supported by {{site.data.keyword.cis_full}}, including IP addresses, hostnames, and ASNs, and how to use them effectively.
+{: shortdesc}
 
 CIS supports the following custom list types:
 

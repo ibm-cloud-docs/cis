@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-17"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting proxy modes
+# Configuring proxy modes for load balancers in {{site.data.keyword.cis_short_notm}}
 {: #proxy-modes}
+
+Learn how to set proxy modes for load balancers in {{site.data.keyword.cloud_notm}}, including HTTP proxy and DNS-only modes, and their impact on traffic routing behavior.
+{: shortdesc}
 
 Load balancers support DNS-only and HTTP proxy modes. You can have HTTP Proxy and DNS-Only domains in the same load balancer region, but the traffic routing behavior differs as follows:
 

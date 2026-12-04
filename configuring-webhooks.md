@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring webhooks
+# Configuring webhooks in {{site.data.keyword.cis_full_notm}}
 {: #configuring-webhooks}
 
-Webhooks allow {{site.data.keyword.cis_full}} to send real-time notifications to external systems when specific events occur in your account. By integrating webhooks with your alert policies, you can automate responses or trigger workflows in third-party services.
+Learn how to configure webhooks in {{site.data.keyword.cis_full}} to send real-time notifications to external systems and automate responses with alert notifications. By integrating webhooks with your alert policies, you can automate responses or trigger workflows in third-party services.
 {: shortdesc}
 
 You can configure webhooks using the IBM Cloud console, CLI, or API.

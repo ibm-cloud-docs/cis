@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-04"
 
 keywords: log fields
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Accessing log fields
+# Accessing {{site.data.keyword.cis_short_notm}} log fields and datasets
 {: #log-fields}
+
+Learn how to access log fields in {{site.data.keyword.cis_full}}, including available datasets and fields for HTTP requests, firewall events, and DNS logs.
+{: shortdesc}
 
 If `fields` are not specified in the request, a limited set of default fields are returned. Find the full list of all available fields using the following request.
 

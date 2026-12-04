@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Overriding managed rulesets
+# Overriding managed rulesets in {{site.data.keyword.cis_short_notm}}
 {: #overriding-rulesets}
+
+Learn how to override managed rulesets in {{site.data.keyword.cis_short_notm}} to customize their behavior at deployment. Understand the different levels of overrides and their effects.
+{: shortdesc}
 
 To customize the behavior of a managed ruleset, override it at deployment. When you override a ruleset, you specify changes to be executed in addition to the default configuration.
 

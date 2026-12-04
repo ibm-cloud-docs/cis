@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-06-23"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords: Edge functions
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Edge functions use cases
+# Edge function examples and use cases in {{site.data.keyword.cis_short_notm}}
 {: #edge-functions-use-cases}
 
-The following use cases are provided solely as examples, and are not intended for exact duplication in your environment.
+Explore edge functions use cases on {{site.data.keyword.cloud_notm}}, including A/B testing, modifying response headers, and aggregating multiple requests with code examples. The following use cases are provided solely as examples, and are not intended for exact duplication in your environment.
 {: shortdesc}
 
 Exercise caution when you test any of the following code because it might cause a disruption in service.

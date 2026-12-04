@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: waf
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About WAF Attack Score
+# About WAF attack score in {{site.data.keyword.cis_short_notm}}
 {: #waf-attack-score}
 
-WAF Attack Score helps detect variations of known attacks by analyzing request behavior and payload characteristics. This capability complements [WAF managed rules](/docs/cis?topic=cis-managed-rules-overview) by identifying malicious traffic that does not exactly match existing rule signatures.
+Learn how WAF attack score uses machine learning to detect variations of known attacks by analyzing request behavior and payload characteristics. This capability complements [WAF managed rules](/docs/cis?topic=cis-managed-rules-overview) by identifying malicious traffic that does not exactly match existing rule signatures.
 {: shortdesc}
 
 WAF managed rules use continuously updated rulesets to detect well-known attack patterns with a lower false-positive rate. These rules are effective for established attack vectors but are not optimized to detect modified or obfuscated attacks, such as those generated through fuzzing techniques.

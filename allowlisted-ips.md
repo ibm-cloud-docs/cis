@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2024
-lastupdated: "2024-07-17"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords: whitelisted IP addresses, CIS Edges, allowlisted IP addresses
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.cis_short_notm}} allowlisted IP addresses
+# Allowlisted IP addresses for the {{site.data.keyword.cis_short_notm}} proxy
 {: #cis-allowlisted-ip-addresses}
+
+Find the IP addresses that the {{site.data.keyword.cis_full}} proxy uses for client-to-proxy and proxy-to-origin communication, and learn how to update your allowlists.
+{: shortdesc}
 
 The following API lists all IP addresses used by the CIS proxy. The CIS proxy uses only addresses from this list, for both client-to-proxy and proxy-to-origin communication.
 

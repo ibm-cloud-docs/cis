@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-01"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# OWASP ruleset
+# OWASP core ruleset for {{site.data.keyword.cis_short_notm}} WAF
 {: #owasp-rule-set-for-waf}
+
+Learn about the OWASP core ruleset for WAF, its paranoia levels, and sensitivity thresholds to secure your {{site.data.keyword.cloud_notm}} applications effectively.
+{: shortdesc}
 
 The OWASP Core Ruleset for WAF contains generic attack detection rules. The OWASP rules protect against many common attack categories, including SQL injection, cross-site scripting, and local file inclusion. {{site.data.keyword.cis_short_notm}} provides, but does not curate these rules.
 

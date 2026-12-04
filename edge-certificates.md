@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: edge certificates
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing edge certificates
+# Managing edge certificates in {{site.data.keyword.cis_short_notm}}
 {: #managing-edge-certs}
 
-Edge certificates are TLS certificates that are presented to users when they access your domain over HTTPS. These certificates secure the connection between the browser and the {{site.data.keyword.cis_full}} edge network. {{site.data.keyword.cis_short_notm}} offers three types of edge certificates: Universal, Advanced, and Custom.
+Learn about the universal, advanced, and custom edge certificates that secure connections between browsers and the {{site.data.keyword.cis_full}} edge network. Edge certificates are TLS certificates that are presented to users when they access your domain over HTTPS. These certificates secure the connection between the browser and the {{site.data.keyword.cis_full}} edge network. {{site.data.keyword.cis_short_notm}} offers three types of edge certificates: Universal, Advanced, and Custom.
 {: shortdesc}
 
 ![Diagram of an edge certificate](images/edge-cert.svg "Diagram of an edge certificate"){: caption="A diagram of an edge certificate" caption-side="bottom"}

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020
-lastupdated: "2020-11-13"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #waf-false-pos-neg}
 {: troubleshoot}
 
-By default, the Web Application Firewall (WAF) is fully managed through the dashboard and is compatible with most websites and web applications. However, you might encounter false positives and false negatives.
+Learn how to troubleshoot false positives and false negatives in {{site.data.keyword.cis_short_notm}} web application firewall (WAF) to ensure your website's security and availability. By default, the Web Application Firewall (WAF) is fully managed through the dashboard and is compatible with most websites and web applications. However, you might encounter false positives and false negatives.
 {: shortdesc}
 
 False positives happen when legitimate requests are detected and filtered as malicious. False negatives occur when malicious requests are not filtered.

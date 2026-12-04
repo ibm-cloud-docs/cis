@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: custom lists
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating custom lists and adding items
+# Creating custom lists and managing items in {{site.data.keyword.cis_short_notm}}
 {: #create-custom-lists-add-items}
 
-Custom lists are a practical way to group related items, such as IP addresses, domains, or user IDs, for easier management and reuse. Custom lists help simplify rule configuration, reduce repetition, and make updates more efficient by centralizing control in one place.
+Learn how to create custom lists and add items for easier management and reuse in {{site.data.keyword.cloud_notm}}, simplifying rule configuration and updates. Custom lists help simplify rule configuration, reduce repetition, and make updates more efficient by centralizing control in one place.
 {: shortdesc}
 
 You can create and add items to a custom list using the console, CLI, API, and Terraform.

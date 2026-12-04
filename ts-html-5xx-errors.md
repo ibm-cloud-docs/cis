@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Troubleshooting 500 class errors
+# Troubleshooting 500 class errors in {{site.data.keyword.cis_short_notm}}
 {: #html-5xx-errors}
 {: troubleshoot}
 
-Diagnose and resolve 500 class errors for CIS proxied sites using the following sections.
+Diagnose and resolve 500 class errors for {{site.data.keyword.cis_short_notm}} proxied sites with step-by-step guidance on identifying and fixing issues with origin web servers.
 {: shortdesc}
 
 ## Before you begin

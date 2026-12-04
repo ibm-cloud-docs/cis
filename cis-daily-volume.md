@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-12-12"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: graphql
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Estimating daily log volume
+# Estimating daily log volume for {{site.data.keyword.cis_short_notm}}
 {: #volume-estimate}
 
-To estimate your daily log volume, you can look at the relevant count of metrics for your logged datasets and fields.
+Learn how to estimate your daily log volume by analyzing logged datasets and fields in {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 You can configure a Logpush job to analyze a single log to get the average amount of data per log. To do so, make a GraphQL query with an HTTP dataset (such as `httpRequestsAdaptiveGroups`). Then, multiply the average data per log by the average number of requests per day to get the number of requests per day. For example:

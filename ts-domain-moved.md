@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,6 +17,9 @@ content-type: troubleshoot
 # Why is my domain still in `Moved` status?
 {: #domain-moved-status}
 {: troubleshoot}
+
+Resolve issues with a domain remaining in moved status on {{site.data.keyword.cloud_notm}} by checking DNS registrar settings and using the activation check API.
+{: shortdesc}
 
 You have a domain that should be `Active`, but is still in the `Moved` status.
 {: tsSymptoms}

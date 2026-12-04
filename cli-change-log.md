@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-10-19"
+lastupdated: "2026-12-04"
 
 keywords: change log for cis cli, updates to cis-cli-plugin
 
@@ -18,7 +18,7 @@ content-type: release-note
 # {{site.data.keyword.cis_short_notm}} CLI change log
 {: #cli-change-log}
 
-In this change log, you can learn about the latest changes, improvements, and updates for the {{site.data.keyword.cis_full_notm}} CLI.
+Stay up to date with the latest changes, improvements, and updates for the {{site.data.keyword.cis_full}} CLI. Learn about new features, bug fixes, and more.
 {: shortdesc}
 
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Troubleshooting 1000 class errors
+# Troubleshooting 1000 class errors in {{site.data.keyword.cis_short_notm}}
 {: #html-1xxx-errors}
 {: troubleshoot}
 
-1000 class errors will appear in the HTML body of the response. HTTP 409, 530, 403, and 429 errors are the HTTP error codes returned in the HTTP status header of a response.
+Learn how to resolve 1000 class errors that appear in the HTML body of a response, including HTTP error codes 409, 530, 403, and 429 in {{site.data.keyword.cloud_notm}}. HTTP 409, 530, 403, and 429 errors are the HTTP error codes returned in the HTTP status header of a response.
 {: shortdesc}
 
 ## Error 1000: DNS points to prohibited IP

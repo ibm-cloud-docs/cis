@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About origin rules
+# About origin rules in {{site.data.keyword.cis_short_notm}}
 {: #about-origin-rules}
+
+Learn how to modify requests to your origin server using origin rules in {{site.data.keyword.cis_full}}, overriding settings like host headers and destination ports.
+{: shortdesc}
 
 Origin rules allow you to modify how requests are sent to your origin server. You can use origin rules to override origin settings such as the destination host header, origin host, or destination port before traffic is forwarded to the origin.
 

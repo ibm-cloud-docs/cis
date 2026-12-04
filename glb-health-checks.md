@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up health checks
+# Configuring health checks for load balancing in {{site.data.keyword.cis_short_notm}}
 {: #glb-features-healthchecks}
 
-A health check helps gain insight into the availability of pools so that traffic can be routed to the healthy ones.
+Set up health checks to monitor the availability of load balancer pools and route traffic to healthy origins with {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 These checks periodically send HTTP, HTTPS, or TCP requests and monitor the responses. They can be configured with a customized port, interval, timeout, status code, and more. As soon as a pool is marked unhealthy, traffic is intelligently rerouted to another available pool.

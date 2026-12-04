@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-06-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring traffic steering 
+# Optimizing traffic with traffic steering modes in {{site.data.keyword.cis_short_notm}}
 {: #traffic-steering}
 
-Load balancing provides several traffic steering modes, which allow customers to optimize how load balancers route traffic.
+Learn how to configure traffic steering modes on {{site.data.keyword.cloud_notm}} to optimize load balancer routing for improved performance and reliability.
 {: shortdesc}
 
 You can configure traffic steering from the load balancing dashboard, in the **Edit Load Balancer** panel. You can also configure traffic steering via the {{site.data.keyword.cis_short_notm}} API. Available steering options include standard failover (steering disabled), dynamic steering, and geo steering.

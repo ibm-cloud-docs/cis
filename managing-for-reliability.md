@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: reliability, best practices
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing your {{site.data.keyword.cis_short_notm}} deployment for optimal reliability
+# Optimizing your {{site.data.keyword.cis_short_notm}} deployment for reliability
 {: #manage-your-ibm-cloud-internet-services-deployment-for-optimal-reliability}
 
-To achieve optimal reliability for your {{site.data.keyword.cis_full}} deployment, you can set up a helpful DNS configuration and global load balancers. For additional reliability, you can use page rules to ensure that your web content is delivered, even if your origin server or the cache has a problem.
+Achieve optimal reliability for your {{site.data.keyword.cis_full}} deployment by configuring DNS, using global load balancers, and setting up page rules. For additional reliability, you can use page rules to ensure that your web content is delivered, even if your origin server or the cache has a problem.
 {: shortdesc}
 
 Generally, the recommended best practices are these:

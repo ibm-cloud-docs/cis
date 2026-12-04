@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-04-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using the {{site.data.keyword.cis_short_notm}} Security Events capability
+# Security events in {{site.data.keyword.cis_short_notm}}
 {: #using-the-cis-security-events-capability}
 
-Reviewing Security Events gives you insight into your web traffic and into any potentially malicious activity against your website. Reviewing Security Events also helps you optimize your WAF configuration.
+Review {{site.data.keyword.cis_short_notm}} security events to gain insights into web traffic and optimize your WAF configuration for enhanced security. Reviewing Security Events gives you insight into your web traffic and into any potentially malicious activity against your website.
 {: shortdesc}
 
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-03-26"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Renewal and expiration of certificates
+# Certificate renewal and expiration in {{site.data.keyword.cis_short_notm}}
 {: #renewal-and-expiration}
 
-Understand how custom certificates are renewed, how expiration is handled, and what happens to your domains when certificates expire in CIS.
+Learn how custom certificates are renewed, how expiration is handled, and the impact on your domains when certificates expire in {{site.data.keyword.cis_full}}.
 {: shortdesc}
 
 ## Renewing custom certificates

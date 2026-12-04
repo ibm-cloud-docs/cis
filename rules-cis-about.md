@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About rules
+# About rules in {{site.data.keyword.cis_short_notm}}
 {: #about-cis-rules}
 
-Rules in CIS allow you to inspect incoming HTTP requests and apply actions based on matching conditions. Rules are evaluated by the Ruleset Engine, which processes requests through a series of execution phases before traffic reaches the origin server.
+Learn how {{site.data.keyword.cis_short_notm}} rules inspect incoming HTTP requests and apply actions based on matching conditions using the ruleset engine. Rules are evaluated by the Ruleset Engine, which processes requests through a series of execution phases before traffic reaches the origin server.
 {: shortdesc}
 
 A rule consists of the following components:

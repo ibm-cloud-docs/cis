@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-03-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,6 +17,9 @@ content-type: troubleshoot
 # Why am I seeing ERR_TOO_MANY_REDIRECTS in CIS?
 {: #ts-redirect-loops}
 {: troubleshoot}
+
+Learn how to troubleshoot and fix err_too_many_redirects errors in {{site.data.keyword.cis_full}} caused by SSL/TLS encryption mode misconfigurations or conflicting settings.
+{: shortdesc}
 
 The `ERR_TOO_MANY_REDIRECTS` error occurs when a browser is unable to load a website because it becomes stuck in a continuous redirect cycle. Instead of reaching the intended page, the request is repeatedly sent between URLs. In CIS, this issue most commonly appears after adding a [new domain](/docs/cis?topic=cis-getting-started#process-overview-new) or modifying security, SSL/TLS, or redirect configurations.
 

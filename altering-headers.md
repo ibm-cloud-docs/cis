@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-06-02"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Altering headers
+# Altering headers with {{site.data.keyword.cis_short_notm}} edge functions
 {: #altering-headers}
 
-This example illustrates how to add, change, or delete headers sent in a request or returned in a response.
+Learn how to add, change, or delete headers in requests and responses using {{site.data.keyword.cis_short_notm}} edge functions.
 {: shortdesc}
 
 You can't modify the value of certain headers, such as `server`, `eh-cache-tag`, or `eh-cdn-cache-control`.

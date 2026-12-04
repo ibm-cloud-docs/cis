@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-05-20"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Caching
+# Caching in {{site.data.keyword.cis_short_notm}}
 {: #caching-concepts}
 
-Caching is the process of storing files on edge servers to improve the response time when serving those files to customers. By storing files closer to users, caching reduces the time it takes for data to travel across the network, commonly known as latency.
+Learn how caching works on {{site.data.keyword.cloud_notm}} to reduce latency and improve response times by storing files on edge servers closer to users. By storing files closer to users, caching reduces the time it takes for data to travel across the network, commonly known as latency.
 {: shortdesc}
 
 By default, CIS caches static files, which include many types of image and text files (non-HTML). The cache includes files only from your websites and doesn't cover third-party resources, such as those from social networking sites. Currently, CIS does not cache based on MIME type.

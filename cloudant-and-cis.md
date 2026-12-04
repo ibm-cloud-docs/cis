@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2020
-lastupdated: "2020-06-24"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords: Cloudant database, CORS, cross-origin resource sharing, host header
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Accessing your Cloudant database through {{site.data.keyword.cis_short_notm}}
 {: #access-cloudant-through-cis}
 
-Follow these steps to access your Cloudant database through {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}).
+Learn how to access your Cloudant database through {{site.data.keyword.cis_full}} with step-by-step instructions.
 {: shortdesc}
 
 ## Before you begin

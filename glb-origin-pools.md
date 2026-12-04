@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-06-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up origin pools
+# Setting up origin pools for global load balancing
 {: #glb-features-pools}
 
-An origin pool is a group of origin servers that receive traffic from a global load balancer. Origins can be identified by IP address or hostname, and pools can be associated with a specific region or made available globally.
+Learn how to set up origin pools for global load balancing on {{site.data.keyword.cloud_notm}}, including configuring pool settings and distributing traffic among origin servers. Origins can be identified by IP address or hostname, and pools can be associated with a specific region or made available globally.
 {: shortdesc}
 
 You can configure the minimum number of healthy origins that must be available for a pool to be considered healthy, as well as the health check used to monitor the pool.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-06-05"
+lastupdated: "2026-12-04"
 
 keywords: global load balancing, openshift routes, failover, disaster recovery, CIS, origin pools
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About global load balancers
+# About global load balancers for high availability in {{site.data.keyword.cis_short_notm}}
 {: #about-global-load-balancers}
 
-Traffic is routed to the highest-priority healthy origin pool and automatically fails over to secondary pools when needed to ensure continuous application availability. When pools are associated with specific regions, traffic is directed to the nearest or most appropriate regional pool. If no regional pools are available, traffic falls back to the default pool.
+Learn how to use global load balancers to distribute traffic across multiple regions, provide failover between application environments, and improve performance. Traffic is routed to the highest-priority healthy origin pool and automatically fails over to secondary pools when needed to ensure continuous application availability. When pools are associated with specific regions, traffic is directed to the nearest or most appropriate regional pool. If no regional pools are available, traffic falls back to the default pool.
 {: shortdesc}
 
 You can configure global load balancing to:

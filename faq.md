@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -14,6 +14,9 @@ subcollection: cis
 
 # FAQ for {{site.data.keyword.cis_full_notm}}
 {: #faq}
+
+Get answers to frequently asked questions about {{site.data.keyword.cis_full}}, including plans, trials, billing, and account access management.
+{: shortdesc}
 
 Have a question about {{site.data.keyword.cis_full}}? Review these frequently asked questions, which provide answers to provisioning concerns, application access, and other common inquiries.
 

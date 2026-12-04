@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords: lists
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About lists
+# About lists in {{site.data.keyword.cis_short_notm}}
 {: #lists}
+
+Learn how to use lists to simplify rule expressions in {{site.data.keyword.cis_full}}, including custom and managed lists for IP addresses, hostnames, and more.
+{: shortdesc}
 
 Use lists to refer to a group of items (such as IP addresses) collectively, by name, in rule expressions. You can create your own custom lists or use lists managed by CIS, such as [managed IP lists](/docs/cis?topic=cis-using-managed-lists&interface=ui#managed-ip-lists).
 

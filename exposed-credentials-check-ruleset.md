@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-02-24"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Exposed Credentials Check ruleset
+# Exposed credentials check ruleset in {{site.data.keyword.cis_short_notm}}
 {: #exposed-credentials-check-ruleset}
+
+Learn about the exposed credentials check ruleset, pre-configured rules that check requests against a public database of stolen credentials.
+{: shortdesc}
 
 The Exposed Credentials Check ruleset (part of Managed Rules) is a set of pre-configured rules for content management system applications that check against a public database of stolen credentials. When enabled in a rule, exposed credentials checking occurs when the rule expression evaluates to `true`.
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2024
-lastupdated: "2024-07-17"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #troubleshoot-your-cis-network-connection}
 {: troubleshoot}
 
-Use the following methods to gather information that can help you to troubleshoot your network connection.
+Learn how to troubleshoot your {{site.data.keyword.cis_full}} network connection using tools like curl, dig, and traceroute to identify and resolve problems.
 {: shortdesc}
 
 

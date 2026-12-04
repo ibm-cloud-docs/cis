@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a configuration rules
+# Creating configuration rules in {{site.data.keyword.cis_short_notm}}
 {: #create-config-rules}
 
-Create a configuration rule by adding it to the `http_config_settings` phase ruleset for a zone.
+Learn how to create configuration rules by adding them to the http_config_settings phase ruleset for a zone in {{site.data.keyword.cloud_notm}}.
+{: shortdesc}
 
 ## Before you begin
 {: #before-begin-api}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Migrating to WAF custom rules
 {: #migrating-to-custom-rules}
 
-{{site.data.keyword.cis_short_notm}} upgraded existing [firewall rules](/docs/cis?topic=cis-about-firewall-rules) to use the [Ruleset Engine](/docs/cis?topic=cis-about-rule-sets); where they are now known as [custom rules](/docs/cis?topic=cis-custom-rules-overview). With custom rules, users get as much protection with a few extra features. In the {{site.data.keyword.cis_short_notm}} dashboard, these rules can still be found in the **Security page > Firewall rules tab**.
+Learn how to migrate to {{site.data.keyword.cis_short_notm}} WAF custom rules, understand the differences between firewall rules and custom rules, and customize block actions. {{site.data.keyword.cis_short_notm}} upgraded existing [firewall rules](/docs/cis?topic=cis-about-firewall-rules) to use the [Ruleset Engine](/docs/cis?topic=cis-about-rule-sets); where they are now known as [custom rules](/docs/cis?topic=cis-custom-rules-overview). With custom rules, users get as much protection with a few extra features. In the {{site.data.keyword.cis_short_notm}} dashboard, these rules can still be found in the **Security page > Firewall rules tab**.
 {: shortdesc}
 
 If you haven't migrated to WAF custom rules yet, you might have some invalid configuration that prevents the migration from happening. In this case, contact your account team to get help with the migration to WAF custom rules.
