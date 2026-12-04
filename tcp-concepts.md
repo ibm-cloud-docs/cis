@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# TCP connections and limits
+# TCP connections and limits in {{site.data.keyword.cis_short_notm}}
 {: #tcp-concepts}
 
-Transmission Control Protocol (TCP) connections are established between clients and servers when accessing CIS-protected resources. When users request a website using CIS, their requests pass through the CIS infrastructure, enabling DDoS protection and enhanced security.
+Learn about TCP connections and limits when you use {{site.data.keyword.cis_full}}, including connection limits between clients, {{site.data.keyword.cis_short_notm}}, and your origin server. Transmission Control Protocol (TCP) connections are established between clients and servers when accessing CIS-protected resources. When users request a website using CIS, their requests pass through the CIS infrastructure, enabling DDoS protection and enhanced security.
 {: shortdesc}
 
 ## How CIS connects users to the origin server
@@ -33,7 +33,6 @@ When HTTP/HTTPS traffic is proxied through CIS, there are often two established 
 {: #client-cis}
 
 Table 1 lists connection limits between the requesting client and CIS.
-{: shortdesc}
 
 | Type | Limit (seconds)  | HTTP status code at limit | Configurable |
 |----------------|---------|-----------|------|
@@ -45,7 +44,6 @@ Table 1 lists connection limits between the requesting client and CIS.
 {: #cis-origin}
 
 Table 2 lists connection limits between CIS and the origin server.
-{: shortdesc}
 
 | Type | Limit (seconds) | HTTP status code at limit | Configurable |
 |----------------|---------|-----------|------|

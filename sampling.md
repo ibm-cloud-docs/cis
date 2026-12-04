@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-05-07"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: graphql, metrics, sampling
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using sampling to optimize metrics
+# Optimizing metrics with sampling in {{site.data.keyword.cis_short_notm}}
 {: #sampling}
 
-Use sampling to analyze a subset of data rather than processing every individual data point. It helps maintain performance and scalability while delivering accurate insights. Given the volume of data CIS handles—over 700 million events per second—sampling is essential for delivering fast, cost-effective metrics across large datasets.
+Use sampling to analyze a subset of data and maintain performance and scalability while delivering accurate insights on {{site.data.keyword.cloud_notm}}. Given the volume of data CIS handles—over 700 million events per second—sampling is essential for delivering fast, cost-effective metrics across large datasets.
 {: shortdesc}
 
 In a small number of cases, metrics that are provided in the CIS dashboard and GraphQL API are based on a _sample_—a subset of the dataset. In these cases, CIS metrics return an estimate derived from the sampled value. For example, if during an attack the sampling rate is 10% and 5,000 events are sampled, CIS estimates the total number of events as 50,000 (5,000 × 10) and reports this value.

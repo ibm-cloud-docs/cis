@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adhering to IBM Cloud sanctions on embargoed countries
+# Complying with {{site.data.keyword.cloud_notm}} sanctions on embargoed countries
 {: #adhering-to-embargoed-countries}
 
-Compliance with IBM Cloud sanctions involves the following restrictions that are related to specific embargoed countries: **Iran**, **Cuba**, and **North Korea**. Adhering to these sanctions is crucial for maintaining compliance with international laws and regulations.
+Learn how to adhere to {{site.data.keyword.cloud_notm}} sanctions and comply with international laws and regulations regarding embargoed countries like Iran, Cuba, and North Korea. Adhering to these sanctions is crucial for maintaining compliance with international laws and regulations.
 {: shortdesc}
 
 ## Understanding sanctions and embargoes

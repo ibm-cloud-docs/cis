@@ -18,33 +18,56 @@ toc:
           id: concepts
           label: Concepts
           topics:
-          - cache.md
-          - compression-concepts.md
-          - ddos-concept.md
-          - domain-lifecycle.md
-          - domain-settings.md
-          - dns-concepts.md
-          - events-concept.md
-          - glb.md
-          - grpc-protocol-support.md
-          - http-concepts.md
-          - ip-firewalls.md
-          - range-concept.md
-          - routing.md
-          - tcp-concepts.md
-          - traffic-sequencing.md
-          - url-normalization.md
-          - waf-concept.md
+          - topic: cache.md
+            navtitle: Caching
+          - topic: compression-concepts.md
+            navtitle: Compression and optimization
+          - topic: ddos-concept.md
+            navtitle: DDoS attack concepts
+          - topic: domain-lifecycle.md
+            navtitle: Domain lifecycle
+          - topic: domain-settings.md
+            navtitle: Domain settings
+          - topic: dns-concepts.md
+            navtitle: DNS behavior and resolution logic
+          - topic: events-concept.md
+            navtitle: Events
+          - topic: glb.md
+            navtitle: Global load balancing
+          - topic: grpc-protocol-support.md
+            navtitle: gRPC protocol support
+          - topic: http-concepts.md
+            navtitle: HTTP/2 and HTTP/3 protocols
+          - topic: ip-firewalls.md
+            navtitle: IP firewalls
+          - topic: range-concept.md
+            navtitle: Range applications
+          - topic: routing.md
+            navtitle: Smart routing and tiered caching
+          - topic: tcp-concepts.md
+            navtitle: TCP connections and limits
+          - topic: traffic-sequencing.md
+            navtitle: Traffic sequencing
+          - topic: url-normalization.md
+            navtitle: URL normalization
+          - topic: waf-concept.md
+            navtitle: Web Application Firewall protection
       - topicgroup:
           id: best-practices
           label: Best practices
           topics:
-          - best-practices.md
-          - managing-for-security.md
-          - managing-for-reliability.md
-          - managing-for-performance.md
-          - rate-limit-best-practice.md
-      - security-events.md
+          - topic: best-practices.md
+            navtitle: Best practices for configuring
+          - topic: managing-for-security.md
+            navtitle: Optimizing for security
+          - topic: managing-for-reliability.md
+            navtitle: Optimizing for reliability
+          - topic: managing-for-performance.md
+            navtitle: Optimizing for performance
+          - topic: rate-limit-best-practice.md
+            navtitle: Rate limiting best practices
+      - topic: security-events.md
+        navtitle: Security events
       - release-notes.md
   - navgroup:
       id: tutorial
@@ -61,211 +84,320 @@ toc:
   - navgroup:
       id: howto
       topics:
-      - create-cis-instance.md
-      - add-domain.md
+      - topic: create-cis-instance.md
+        navtitle: Creating an instance
+      - topic: add-domain.md
+        navtitle: Configuring a full zone
       - topicgroup:
           label: CNAME (partial) configuration
           topics:
-          - cname-setup.md
-          - start-with-subdomain.md
-          - cname-dns-resolution.md
-      - dns.md
-      - name-server.md
-      - multi-domain.md
-      - how-to.md
-      - private-endpoint.md
+          - topic: cname-setup.md
+            navtitle: Configuring a partial CNAME zone
+          - topic: start-with-subdomain.md
+            navtitle: Getting started with a new subdomain
+          - topic: cname-dns-resolution.md
+            navtitle: DNS resolution (partial CNAME)
+      - topic: dns.md
+        navtitle: Configuring DNS records
+      - topic: name-server.md
+        navtitle: Delegating your domain
+      - topic: multi-domain.md
+        navtitle: Adding multiple domains
+      - topic: how-to.md
+        navtitle: Getting started with the console
+      - topic: private-endpoint.md
+        navtitle: Connecting privately
       - topicgroup:
           label: Managing certificates
           topics:
-          - edge-certificates.md
-          - origin.md
-          - renew-expire-certificates.md
+          - topic: edge-certificates.md
+            navtitle: Managing edge certificates
+          - topic: origin.md
+            navtitle: Securing origin servers with certificates
+          - topic: renew-expire-certificates.md
+            navtitle: Certificate renewal and expiration
       - topicgroup:
           label: Working with Range applications
           id: range
           topics:
-          - about-range.md
-          - range.md
-          - proxy-protocol.md
+          - topic: about-range.md
+            navtitle: About Range applications
+          - topic: range.md
+            navtitle: Creating Range applications
+          - topic: proxy-protocol.md
+            navtitle: Enabling proxy protocol
       - topicgroup:
           label: Working with TLS
           id: tls
           topics:
-          - about-tls.md
-          - ssl-options.md
-          - mtls.md
-          - auth-origin-pull.md
-          - cipher-suites.md
-          - total-tls.md
-          - about-post-quantum.md
+          - topic: about-tls.md
+            navtitle: About TLS
+          - topic: ssl-options.md
+            navtitle: Configuring TLS settings
+          - topic: mtls.md
+            navtitle: Configuring mutual TLS authentication
+          - topic: auth-origin-pull.md
+            navtitle: Authenticated origin pull
+          - topic: cipher-suites.md
+            navtitle: Configuring cipher suites
+          - topic: total-tls.md
+            navtitle: Configuring Total TLS
+          - topic: about-post-quantum.md
+            navtitle: Post-quantum cryptography
       - topicgroup:
           label: Working with DDoS protection
           topics:
-          - ddos-about.md
+          - topic: ddos-about.md
+            navtitle: DDoS protection
           - ddos-preventing-attacks.md
-          - ddos-responding.md
-          - ddos-defense-mode.md
-          - ddos-low-slow-attacks.md
-          - ddos-using-third-party-services.md
-          - ddos-attack-protection.md
+          - topic: ddos-responding.md
+            navtitle: Responding to DDoS attacks
+          - topic: ddos-defense-mode.md
+            navtitle: Activating defense mode
+          - topic: ddos-low-slow-attacks.md
+            navtitle: Mitigating low and slow DDoS attacks
+          - topic: ddos-using-third-party-services.md
+            navtitle: Third-party services and DDoS
+          - topic: ddos-attack-protection.md
+            navtitle: HTTP DDoS Attack Protection
       - topicgroup:
           label: Working with rulesets
           topics:
-          - about-rule-sets.md
-          - ruleset-engine-actions.md
-          - integrating-lists-rules.md
-          - waf-testing.md
-          - waf-attack-score.md
+          - topic: about-rule-sets.md
+            navtitle: About rulesets
+          - topic: ruleset-engine-actions.md
+            navtitle: Ruleset engine rules language
+          - topic: integrating-lists-rules.md
+            navtitle: Using lists in firewall rules
+          - topic: waf-testing.md
+            navtitle: Configuring WAF
+          - topic: waf-attack-score.md
+            navtitle: About WAF attack score
       - topicgroup:
           label: Working with lists
           id: lists
           topics:
-          - lists.md
+          - topic: lists.md
+            navtitle: About lists
           - topicgroup:
               label: Using custom lists
               id: custom-lists
               topics:
-              - custom-lists.md
-              - custom-list-types.md
-              - custom-list-create.md
-          - managed-lists.md
+              - topic: custom-lists.md
+                navtitle: About custom lists
+              - topic: custom-list-types.md
+                navtitle: Custom list types
+              - topic: custom-list-create.md
+                navtitle: Creating custom lists
+          - topic: managed-lists.md
+            navtitle: Using managed lists
       - topicgroup:
           label: Working with WAF custom rules
           topics:
-          - custom-rules.md
-          - custom-rules-creating.md
-          - custom-rules-fields-and-expressions.md
+          - topic: custom-rules.md
+            navtitle: About WAF custom rules
+          - topic: custom-rules-creating.md
+            navtitle: Creating and managing WAF custom rules
+          - topic: custom-rules-fields-and-expressions.md
+            navtitle: Configuring fields and expressions
       - topicgroup:
           label: Working with WAF managed rules
           topics:
-          - about-managed-rules.md
-          - deploy-rule-sets.md
-          - override-rule-sets.md
-          - handling-false-positives-managed-rules.md
+          - topic: about-managed-rules.md
+            navtitle: About WAF managed rules
+          - topic: deploy-rule-sets.md
+            navtitle: Deploying managed rulesets
+          - topic: override-rule-sets.md
+            navtitle: Overriding managed rulesets
+          - topic: handling-false-positives-managed-rules.md
+            navtitle: Resolving false positives
           - topicgroup:
               label: Available managed rulesets
               topics:
-              - cis-ruleset.md
-              - owasp-rule-set-for-waf.md
-              - exposed-credentials-check-ruleset.md
-              - leaked-credential-checks.md
-              - owasp-evaluation-example.md
+              - topic: cis-ruleset.md
+                navtitle: Rulesets
+              - topic: owasp-rule-set-for-waf.md
+                navtitle: OWASP ruleset
+              - topic: exposed-credentials-check-ruleset.md
+                navtitle: Exposed credentials check ruleset
+              - topic: leaked-credential-checks.md
+                navtitle: Detecting leaked credentials
+              - topic: owasp-evaluation-example.md
+                navtitle: OWASP request threat score example
       - topicgroup:
           label: Working with rate-limiting rules
           topics:
-          - rate-limiting.md
-          - rate-limit-ruleset.md
+          - topic: rate-limiting.md
+            navtitle: Configuring rate limiting
+          - topic: rate-limit-ruleset.md
+            navtitle: Rate-limiting rulesets
       - topicgroup:
           label: Working with legacy firewall rules
           topics:
           - migration-custom-rules.md
-          - firewall-rule.md
-          - actions.md
-          - fields-and-expressions.md
-          - order-and-priority.md
+          - topic: firewall-rule.md
+            navtitle: Configuring firewall rules
+          - topic: actions.md
+            navtitle: Configuring firewall rule actions
+          - topic: fields-and-expressions.md
+            navtitle: Defining firewall rules with fields
+          - topic: order-and-priority.md
+            navtitle: Setting rule priorities
       - topicgroup:
           label: Working with rules
           id: rules
           topics:
-          - rules-cis-about.md
+          - topic: rules-cis-about.md
+            navtitle: About rules
           - topicgroup:
               label: Working with configuration rules
               id: configuration rules
               topics:
-              - rules-working-with-configuration.md
-              - rules-create-rule-config.md
-              - rules-available-settings-config.md
+              - topic: rules-working-with-configuration.md
+                navtitle: About configuration rules
+              - topic: rules-create-rule-config.md
+                navtitle: Creating configuration rules
+              - topic: rules-available-settings-config.md
+                navtitle: Configuration rules settings
           - topicgroup:
               label: Working with origin rules
               id: origin rules
               topics:
-              - rules-working-with-origin.md
-              - rules-create-origin-rules.md
-              - rules-available-settings-origin.md
+              - topic: rules-working-with-origin.md
+                navtitle: About origin rules
+              - topic: rules-create-origin-rules.md
+                navtitle: Creating origin rules
+              - topic: rules-available-settings-origin.md
+                navtitle: Origin rules settings
           - topicgroup:
               label: Working with page rules
               topics:
-              - using-page-rules.md
-              - caching-with-page-rules.md
-              - resolve-override-cos.md
+              - topic: using-page-rules.md
+                navtitle: Configuring page rules
+              - topic: caching-with-page-rules.md
+                navtitle: Configuring caching with page rules
+              - topic: resolve-override-cos.md
+                navtitle: Configuring resolve override
       - topicgroup:
           label: Working with global load balancers
           topics:
-          - glb-about-glb.md
-          - glb-dns-records.md
-          - glb-origin-pools.md
-          - glb-health-checks.md
-          - glb-traffic-steering.md
-          - glb-proxy-modes.md
-          - glb-session-affinity.md
-          - glb-setup.md
-      - custom-page.md
+          - topic: glb-about-glb.md
+            navtitle: About global load balancers
+          - topic: glb-dns-records.md
+            navtitle: Configuring load balancers with DNS records
+          - topic: glb-origin-pools.md
+            navtitle: Setting up origin pools
+          - topic: glb-health-checks.md
+            navtitle: Configuring health checks
+          - topic: glb-traffic-steering.md
+            navtitle: Optimizing traffic with steering modes
+          - topic: glb-proxy-modes.md
+            navtitle: Configuring proxy modes
+          - topic: glb-session-affinity.md
+            navtitle: Configuring session affinity
+          - topic: glb-setup.md
+            navtitle: Creating global load balancers
+      - topic: custom-page.md
+        navtitle: Custom error pages
       - topicgroup:
           label: Working with Edge functions
           id: edge-functions
           topics:
-          - edge-functions.md
-          - edge-function-actions.md
+          - topic: edge-functions.md
+            navtitle: How edge functions work
+          - topic: edge-function-actions.md
+            navtitle: Configuring actions and triggers
           - topicgroup:
               label: Edge function examples
               id: examples
               topics:
-              - altering-headers.md
-              - redirect-country-code.md
-              - modify-response-props.md
+              - topic: altering-headers.md
+                navtitle: Altering headers
+              - topic: redirect-country-code.md
+                navtitle: Redirecting by visitor country code
+              - topic: modify-response-props.md
+                navtitle: Modifying response properties
               - setting-security-headers.md
       - topicgroup:
           label: Working with logs
           id: logs
           topics:
-          - logpull.md
-          - log-lookup-rayid.md
-          - logpush.md
-          - log-fields.md
-          - instant-logs.md
-          - cis-daily-volume.md
-          - additional-owasp-log.md
+          - topic: logpull.md
+            navtitle: Accessing request logs with Logpull
+          - topic: log-lookup-rayid.md
+            navtitle: Investigating requests with Ray ID
+          - topic: logpush.md
+            navtitle: Configuring Logpush jobs
+          - topic: log-fields.md
+            navtitle: Accessing log fields
+          - topic: instant-logs.md
+            navtitle: Accessing live traffic data
+          - topic: cis-daily-volume.md
+            navtitle: Estimating daily log volume
+          - topic: additional-owasp-log.md
+            navtitle: Enabling enhanced OWASP logging
       - topicgroup:
           label: Working with metrics
           id: metrics
           topics:
-          - graphql.md
-          - graphql-edge-func.md
-          - graphql-firewall.md
-          - query-basics.md
-          - compose-query-graphiql.md
-          - sampling.md
+          - topic: graphql.md
+            navtitle: Setting up GraphQL
+          - topic: graphql-edge-func.md
+            navtitle: Querying edge function metrics
+          - topic: graphql-firewall.md
+            navtitle: Querying firewall events
+          - topic: query-basics.md
+            navtitle: Querying basics
+          - topic: compose-query-graphiql.md
+            navtitle: Composing GraphQL queries with GraphiQL
+          - topic: sampling.md
+            navtitle: Optimizing metrics with sampling
           - query-http-events.md
-          - view-firewall-groups.md
+          - topic: view-firewall-groups.md
+            navtitle: Analyzing firewall events by group
       - topicgroup:
           id: alerts
           label: Working with alerts
           topics:
-          - alerts-types.md
-          - alerts.md
-          - configuring-webhooks.md
+          - topic: alerts-types.md
+            navtitle: Alert types
+          - topic: alerts.md
+            navtitle: Configuring alert policies
+          - topic: configuring-webhooks.md
+            navtitle: Configuring webhooks
       - topicgroup:
           label: Working with Bot management
           topics:
-          - about-bots.md
+          - topic: about-bots.md
+            navtitle: About bot management
           - machine-learning-model.md
-          - javascript-detections.md
-          - bot-management-fields.md
+          - topic: javascript-detections.md
+            navtitle: JavaScript detections
+          - topic: bot-management-fields.md
+            navtitle: Bot management fields
       - topicgroup:
           label: Enhancing security
           topics:
-          - iam.md
-          - architecture-workload-isolation.md
-          - data-security.md
-          - vpe-vpc-connect-cis.md
+          - topic: iam.md
+            navtitle: Managing access
+          - topic: architecture-workload-isolation.md
+            navtitle: Understanding architecture and isolation
+          - topic: data-security.md
+            navtitle: Securing your data
+          - topic: vpe-vpc-connect-cis.md
+            navtitle: Connecting with virtual private endpoints
       - topicgroup:
           label: Observability
           topics:
-          - at_events.md
-          - at_iam.md
-      - cis-delete.md
+          - topic: at_events.md
+            navtitle: Activity tracking events
+          - topic: at_iam.md
+            navtitle: IAM and Activity Tracker actions
+      - topic: cis-delete.md
+        navtitle: Deleting an instance
       - terraform.md
-      - terraform-generating-configuration.md
+      - topic: terraform-generating-configuration.md
+        navtitle: Generating configurations
   - navgroup:
       id: reference
       topics:
@@ -281,7 +413,8 @@ toc:
       - topicgroup:
           label: CIS CLI reference
           topics:
-          - cis-cli-plugin.md
+          - topic: cis-cli-plugin.md
+            navtitle: CLI reference guide
           - cli-change-log.md
       - link:
           label: Terraform
@@ -290,39 +423,57 @@ toc:
           label: CIS use cases
           topics:
           - cloudant-and-cis.md
-          - edge-functions-use-cases.md
+          - topic: edge-functions-use-cases.md
+            navtitle: Edge function examples and use cases
       - topicgroup:
           label: Service dependencies
           topics:
-          - service-dependency.md
+          - topic: service-dependency.md
+            navtitle: Service dependencies
       - topicgroup:
           label: High availability and disaster recovery
           topics:
-          - ha.md
-          - bc-dr.md
-          - ha-dr.md
-      - data-portability.md
-      - responsibilities.md
-      - embargoed-countries.md
-      - plan-comparison.md
-      - transition-plans.md
-      - allowlisted-ips.md
-      - network-ports-cis-proxy.md
-      - helpful-tools.md
-      - hipaa-advisory.md
+          - topic: ha.md
+            navtitle: High availability
+          - topic: bc-dr.md
+            navtitle: Business continuity and disaster recovery
+          - topic: ha-dr.md
+            navtitle: High availability and disaster recovery
+      - topic: data-portability.md
+        navtitle: Understanding data portability
+      - topic: responsibilities.md
+        navtitle: Understanding your responsibilities
+      - topic: embargoed-countries.md
+        navtitle: Complying with IBM Cloud sanctions
+      - topic: plan-comparison.md
+        navtitle: Comparing and choosing plans
+      - topic: transition-plans.md
+        navtitle: Transitioning to updated plans
+      - topic: allowlisted-ips.md
+        navtitle: Allowlisted IP addresses
+      - topic: network-ports-cis-proxy.md
+        navtitle: Network port support
+      - topic: helpful-tools.md
+        navtitle: Helpful tools
+      - topic: hipaa-advisory.md
+        navtitle: HIPAA advisory
   - navgroup:
       id: help
       topics:
       - faq.md
-      - known-limitations.md
+      - topic: known-limitations.md
+        navtitle: Known issues and limitations
       - topicgroup:
           id: troubleshooting
           label: Troubleshooting
           topics:
           - ts-network-connection.md
-          - ts-html-4xx-errors.md
-          - ts-html-5xx-errors.md
-          - ts-html-1xxx-errors.md
+          - topic: ts-html-4xx-errors.md
+            navtitle: Troubleshooting 400 class errors
+          - topic: ts-html-5xx-errors.md
+            navtitle: Troubleshooting 500 class errors
+          - topic: ts-html-1xxx-errors.md
+            navtitle: Troubleshooting 1000 class errors
           - ts-false-pos-neg.md
           - ts-ddos.md
           - ts-universal-certificate.md

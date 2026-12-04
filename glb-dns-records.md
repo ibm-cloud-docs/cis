@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2020
-lastupdated: "2020-10-30"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with load balancers and existing DNS records
+# Configuring load balancers with existing DNS records in {{site.data.keyword.cis_short_notm}}
 {: #existing-dns-records}
 
-A {{site.data.keyword.cis_full}} load balancer is identified by the DNS hostname whose traffic you want to balance (for example, `www.example.com`). The load balancer defines which origin server pools to use, the order in which they are used, and how to geographically distribute traffic among pools.
+Learn how to work with {{site.data.keyword.cis_full}} load balancers and existing DNS records, including hostname configuration and traffic distribution. A {{site.data.keyword.cis_full}} load balancer is identified by the DNS hostname whose traffic you want to balance (for example, `www.example.com`). The load balancer defines which origin server pools to use, the order in which they are used, and how to geographically distribute traffic among pools.
 {: shortdesc}
 
 When you create a load balancer on {{site.data.keyword.cis_short_notm}}, you can do one of the following:
@@ -42,4 +42,3 @@ Ensure that HTTP keep-alive connections are enabled on your origin. {{site.data.
 {: #session-cookies}
 
 Configure [Session Affinity](/docs/cis?topic=cis-session-affinity) to parse HTTP requests by cookie header when you use HTTP cookies to track and bind user sessions to a specific server. Doing so directs each request to the correct application server even when HTTP requests share a TCP connection due to keep-alive.
-

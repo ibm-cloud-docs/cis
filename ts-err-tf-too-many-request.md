@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #ts-too-many-request-tf}
 {: troubleshoot}
 
-When you use Terraform to manage CIS, you might encounter the error **Too Many Requests (429)** during `terraform plan` or `terraform apply`. These errors occur when API request rates exceed the supported limits, which can happen in environments with multiple resources, repeated operations, or when requests are issued in quick succession. Because Terraform can perform concurrent operations and retry failed requests, the total number of API calls can increase rapidly, leading to rate limiting and potentially causing deployments to fail or become unreliable.
+Learn how to resolve too many requests (429) errors during Terraform plan or apply operations when managing {{site.data.keyword.cis_short_notm}} resources on {{site.data.keyword.cloud_notm}}. These errors occur when API request rates exceed the supported limits, which can happen in environments with multiple resources, repeated operations, or when requests are issued in quick succession. Because Terraform can perform concurrent operations and retry failed requests, the total number of API calls can increase rapidly, leading to rate limiting and potentially causing deployments to fail or become unreliable.
 {: shortdesc}
 
 During Terraform operations, CIS API requests can fail with this error: **Too Many Requests (429)**

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-05-20"
+lastupdated: "2026-12-04"
 
 keywords: HA for CIS, DR for CIS, CIS recovery time objective, CIS recovery point objective
 
@@ -13,10 +13,10 @@ subcollection: cis
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Understanding high availability and disaster recovery for CIS
+# High availability and disaster recovery for {{site.data.keyword.cis_short_notm}}
 {: #ha-dr}
 
-[High Availability](#x2284708){: term} (HA) is the ability for a service to remain operational and accessible in the presence of unexpected failures. [Disaster recovery](#x2113280){: term} (DR) is the process of recovering the service instance to a working state.
+Learn about the high availability and disaster recovery architecture for {{site.data.keyword.cis_full}}, including its global load balancer and service objectives. [High Availability](#x2284708){: term} (HA) is the ability for a service to remain operational and accessible in the presence of unexpected failures. [Disaster recovery](#x2113280){: term} (DR) is the process of recovering the service instance to a working state.
 {: shortdesc}
 
 Cloud Internet Services (CIS) is a global service designed to remain operational during regional outages. CIS is designed to meet the [Service Level Objectives (SLO)](/docs/resiliency?topic=resiliency-slo) with all plans.

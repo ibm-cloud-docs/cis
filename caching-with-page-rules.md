@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: Use Page Rules, standard cache levels, Custom Caching Sets
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using page rules with caching
+# Configuring caching with page rules in {{site.data.keyword.cis_short_notm}}
 {: #use-page-rules-with-caching}
 
-Page rules give you the ability to take various actions based on the page's URL, such as creating redirects, fine-tuning caching behavior, or enabling and disabling services.
+Learn how to use page rules to control caching behavior, create redirects, and fine-tune service settings based on URL patterns in {{site.data.keyword.cloud_notm}}. Page rules give you the ability to take various actions based on the page's URL, such as creating redirects, fine-tuning caching behavior, or enabling and disabling services.
 {: shortdesc}
 
 A page rule takes effect on a URL pattern that matches the following format:

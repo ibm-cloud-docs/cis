@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,10 +15,10 @@ content-type: cli-docs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.cis_short_notm}} CLI reference
+# {{site.data.keyword.cis_full_notm}} CLI reference guide
 {: #cis-cli}
 
-{{site.data.keyword.cis_full}} has several families of commands that are available from the command line interface (CLI). Find the full set of commands for {{site.data.keyword.cis_full_notm}} ({{site.data.keyword.cis_short_notm}}) within each set, such as `Create`, `Delete`, and `Update`.
+Explore the {{site.data.keyword.cis_full}} CLI reference, featuring commands for managing {{site.data.keyword.cis_short_notm}} resources, including create, delete, and update operations. {{site.data.keyword.cis_full}} has several families of commands that are available from the command line interface (CLI).
 {: shortdesc}
 
 ## Before you begin

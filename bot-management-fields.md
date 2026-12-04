@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-08-28"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords: managed rules
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Bot management fields
+# Bot management fields in {{site.data.keyword.cis_short_notm}}
 {: #bot-management-fields}
+
+Learn about bot management fields in {{site.data.keyword.cloud_notm}}, including ruleset engine fields and log fields, to enhance your security and traffic management.
+{: shortdesc}
 
 Bot Management provides access to several new variables within the expression builder of Ruleset Engine-based features, such as [WAF custom rules](/docs/cis?topic=cis-custom-rules-overview).
  

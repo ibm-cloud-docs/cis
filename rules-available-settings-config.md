@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuration rules settings
+# Configuration rules settings in {{site.data.keyword.cis_short_notm}}
 {: #config-available-settings}
+
+Learn how to configure various settings in a configuration rule for {{site.data.keyword.cloud_notm}}, including automatic HTTPS rewrites, browser integrity check, and more.
+{: shortdesc}
 
 You can configure the following settings in a configuration rule.
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-08-26"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: graphql, metrics, sampling
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# OWASP evaluation example
+# OWASP request threat score example
 {: #owasp-evaluation-example}
 
-The following example calculates the OWASP request threat score for an incoming request.
+Learn how to calculate the OWASP request threat score for an incoming request with this detailed example.
 {: shortdesc}
 
  The OWASP managed ruleset configuration is as follows:

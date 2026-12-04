@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-10-19"
+lastupdated: "2026-12-04"
 
 keywords: health checks, Free Trial plan, dedicated certificate, known issues
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Known issues and limitations
+# Known issues and limitations of {{site.data.keyword.cis_full_notm}}
 {: #known-limitations}
 
-The following information describes some limitations when working with {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}), as well as some suggested courses of action to improve your experience.
+Discover the known issues and limitations when working with {{site.data.keyword.cis_full}}, along with suggested actions to improve your experience.
 {: shortdesc}
 
 ## General

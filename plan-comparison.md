@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Comparing CIS plans
+# Comparing and choosing {{site.data.keyword.cis_short_notm}} plans
 {: #cis-plan-comparison}
 
-{{site.data.keyword.cis_full}} offers several plans to choose from: no-cost Trial, Standard Next, and Enterprise Tier variations.
+Compare {{site.data.keyword.cis_full}} plans, including trial, Standard Next, and enterprise tier variations, to select the best option for your requirements.
 {: shortdesc}
 
 The no-cost Trial plan is the same as the Standard Next plan, except that it expires after 30 days. Only one trial is available per account. After the Trial plan expires, it is automatically subject to reclamation.

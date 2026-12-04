@@ -2,8 +2,8 @@
 
 copyright:
 
-  years: 2022, 2025
-lastupdated: "2025-07-07"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -11,10 +11,10 @@ keywords:
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling Proxy protocol
+# Enabling proxy protocol for {{site.data.keyword.cis_full_notm}}
 {: #enable-proxy-protocol}
 
-{{site.data.keyword.cis_full_notm}} intercepts packets before forwarding them to your server, so that if you look up a client IP, you see {{site.data.keyword.cis_short_notm}}'s IP rather than the true client IP. However, some services you run might require you to know the true client IP. In those cases, you can use a proxy protocol for {{site.data.keyword.cis_short_notm}} to pass the client IP to your service.
+Learn how to enable proxy protocol for {{site.data.keyword.cis_full}} to pass client IP addresses to your services, supporting both TCP and UDP applications. {{site.data.keyword.cis_full_notm}} intercepts packets before forwarding them to your server, so that if you look up a client IP, you see {{site.data.keyword.cis_short_notm}}'s IP rather than the true client IP. However, some services you run might require you to know the true client IP. In those cases, you can use a proxy protocol for {{site.data.keyword.cis_short_notm}} to pass the client IP to your service.
 {: shortdesc}
 
 Sending proxy information along is dependent on whether TCP or UDP is used. For TCP, Range supports adding Proxy Protocol v1, which is the human readable-version supported by Amazon ELB and NGINX. For UDP applications, {{site.data.keyword.cis_short_notm}} has developed a custom proxy protocol called Simple Proxy Protocol.

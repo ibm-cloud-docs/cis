@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-11-06"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Modifying responses
+# Modifying response properties in {{site.data.keyword.cis_short_notm}} edge functions
 {: #fetch-modify-response-props}
 
-This examples shows how to fetch and modify response properties which are immutable by creating a copy first.
+Learn how to fetch and modify immutable response properties in {{site.data.keyword.cis_short_notm}} edge functions by creating a copy first.
 {: shortdesc}
 
 ```js

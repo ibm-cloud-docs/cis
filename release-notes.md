@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,7 +17,7 @@ content-type: release-note
 # Release notes for {{site.data.keyword.cis_short_notm}}
 {: #release-notes}
 
-Use these release notes to learn about the latest updates to {{site.data.keyword.cis_full}} that are grouped by date.
+Stay up to date with the latest {{site.data.keyword.cis_full}} updates, including new features like AI Security for Apps and endpoint management, and more. Use these release notes to learn about the latest updates to {{site.data.keyword.cis_full}} that are grouped by date.
 {: shortdesc}
 
 

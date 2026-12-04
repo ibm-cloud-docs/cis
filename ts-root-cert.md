@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-03-05"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -17,6 +17,9 @@ content-type: troubleshoot
 # What do I do if I use the Cloudflare Origin root certificate, and it's expiring?
 {: #update-origin-root-ca}
 {: troubleshoot}
+
+Learn how to avoid site disruptions by updating your Cloudflare origin root certificate on {{site.data.keyword.cloud_notm}} before it expires.
+{: shortdesc}
 
 Your origin root certificate has expired, or will soon expire.
 {: tsSymptoms}

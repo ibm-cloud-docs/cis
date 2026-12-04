@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-12-01"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating Total TLS
+# Configuring Total TLS for proxied hostnames
 {: #using-total-tls}
 
 
-Total TLS allows CIS to issue individual certificates for your proxied hostnames. These certificates protect the proxied hostnames not covered by [Universal certificates](/docs/cis?topic=cis-managing-edge-certs#universal-certificate-type).
+Learn how to use Total TLS to issue individual certificates for proxied hostnames not covered by universal certificates in {{site.data.keyword.cis_short_notm}}. These certificates protect the proxied hostnames not covered by [Universal certificates](/docs/cis?topic=cis-managing-edge-certs#universal-certificate-type).
 {: shortdesc}
 
 Total TLS certificates follow the Common Name (CN) restriction of 64 characters [`(RFC 5280)`](https://www.rfc-editor.org/rfc/rfc5280.html){: external}. If you have a hostname that exceeds this length, you can create an [Advanced Certificate](/docs/cis?topic=cis-managing-edge-certs#advanced-certificate-type) through API to cover it.

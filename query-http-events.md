@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2024-12-12"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Querying HTTP events by hostname with GraphQL
 {: #query-http-events}
 
-There are two useful ways you can query HTTP events by hostname with GraphQL:
+Learn how to query HTTP events by hostname with GraphQL, including aggregated metrics and top consuming URLs in a zone.
 {: shortdesc}
 
 * Aggregated HTTP metrics by hostname over time

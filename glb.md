@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-06-08"
+lastupdated: "2026-12-04"
 
 keywords: origin server, pool implementation, origin servers
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Global load balancing
+# Global load balancing in {{site.data.keyword.cis_short_notm}}
 {: #global-load-balancer-glb-concepts}
 
-A global load balancer manages traffic across server resources that are located in multiple regions. While a single origin server can serve all website content if traffic volumes and latency are manageable, a global load balancer uses a pool approach to distribute traffic across multiple origins. This pooling provides several benefits, including:
+Learn how global load balancing on {{site.data.keyword.cloud_notm}} distributes traffic across multiple regions to minimize response time and maximize availability. While a single origin server can serve all website content if traffic volumes and latency are manageable, a global load balancer uses a pool approach to distribute traffic across multiple origins. This pooling provides several benefits, including:
 {: shortdesc}
 
 * Minimizing response time

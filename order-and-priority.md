@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 subcollection: cis
 
@@ -10,13 +10,13 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Prioritizing options
+# Setting rule priorities in {{site.data.keyword.cis_short_notm}}
 {: #priority}
 
 Firewall rules are deprecated. CIS moved existing firewall rules to WAF custom rules. For more information on this change, see [Migrating to custom rules](/docs/cis?topic=cis-migrating-to-custom-rules).
 {: deprecated}
 
-By default, the action you specify in a rule determines the evaluation sequence for your entire ruleset. However, you can set a **priority** option that allows you to force the evaluation sequence to occur before triggering a rule.
+Learn how to prioritize rules in {{site.data.keyword.cloud_notm}} by setting a priority option to control the evaluation sequence and avoid conflicts in your ruleset. By default, the action you specify in a rule determines the evaluation sequence for your entire ruleset. However, you can set a **priority** option that allows you to force the evaluation sequence to occur before triggering a rule.
 {: shortdesc}
 
 You can manage a priority by using the firewall rules UI in the {{site.data.keyword.cis_short_notm}} dashboard. Priority management is also available from the firewall rules API.

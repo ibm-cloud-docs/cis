@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting Transport Layer Security (TLS) options
+# Configuring Transport Layer Security (TLS) settings in {{site.data.keyword.cis_short_notm}}
 {: #cis-tls-options}
 
-The Transport Layer Security (TLS) options let you control whether visitors can browse your website over a secure connection, and when they do, how {{site.data.keyword.cis_full}} connects to your origin server.
+Learn how to control secure connections to your website by using TLS options in {{site.data.keyword.cis_full}} to encrypt data transfer between visitors and your site. The Transport Layer Security (TLS) options let you control whether visitors can browse your website over a secure connection, and when they do, how {{site.data.keyword.cis_full}} connects to your origin server.
 {: shortdesc}
 
 Use the latest version of the TLS protocol (TLS 1.3) for improved security and performance by switching from `Off` to `On`.

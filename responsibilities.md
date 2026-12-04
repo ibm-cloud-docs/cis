@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-07-02"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: Cloud Internet Services, cis, responsibilities, ha, high availability, disaster recovery
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding your responsibilities when using {{site.data.keyword.cis_short_notm}}
+# Understanding your responsibilities with {{site.data.keyword.cis_short_notm}}
 {: #responsibilities-cis}
 
-Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.cis_full}}. For a high-level view of the service types in {{site.data.keyword.cloud}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
+Understand your management responsibilities and terms when using {{site.data.keyword.cis_full}}, including incident, change, and identity management. For a high-level view of the service types in {{site.data.keyword.cloud}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
 {: shortdesc}
 
 Review the following sections for the specific responsibilities for you and for {{site.data.keyword.IBM_notm}} when you use {{site.data.keyword.cis_full_notm}}. For the overall terms of use, see [{{site.data.keyword.cloud}} Terms and Notices](/docs/overview?topic=overview-terms).

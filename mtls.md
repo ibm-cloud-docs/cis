@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: mutual tls, mtls, authentication, certificates
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using mutual TLS
+# Configuring mutual TLS authentication in {{site.data.keyword.cis_short_notm}}
 {: #mtls-features}
 
-Mutual Transport Layer Security (mTLS) authentication ensures that traffic is both secure and trusted in both directions between a client and server. It is only available to customers at any Enterprise plan level.
+Learn how to configure mutual TLS authentication for enhanced security on {{site.data.keyword.cloud_notm}}, ensuring trusted traffic between clients and servers. Mutual Transport Layer Security (mTLS) authentication ensures that traffic is both secure and trusted in both directions between a client and server. It is only available to customers at any Enterprise plan level.
 {: shortdesc}
 
 When mTLS is configured, access is granted only to requests with a corresponding client certificate. When a request reaches your application, CIS responds with a request for the client certificate. If the client fails to present the certificate, the request is not allowed to proceed. Otherwise, the key exchange proceeds.

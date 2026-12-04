@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-02-20"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Alert types
+# Alert types in {{site.data.keyword.cis_short_notm}}
 {: #types-alerts}
+
+Learn about the alert types offered by {{site.data.keyword.cis_full}}, including DDoS attack, certificate, and security events alerts, to monitor your domains.
+{: shortdesc}
 
 {{site.data.keyword.cis_short_notm}} offers the following alert types:
 * DDoS attack alerts include the following two types:

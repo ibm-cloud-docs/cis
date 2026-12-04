@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: public isolation for cloud internet services, compute isolation for cloud internet services, cis architecture, workload isolation in cis
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Learning about {{site.data.keyword.cis_short_notm}} architecture and workload isolation
+# Understanding {{site.data.keyword.cis_short_notm}} architecture and workload isolation
 {: #compute-isolation}
 
-Review the following sample architecture for {{site.data.keyword.cis_full}}, and learn about different isolation levels so that you can choose the solution that best meets the requirements of the workloads that you want to run in the cloud.
+Learn about the architecture of {{site.data.keyword.cis_full}} and explore different workload isolation levels to choose the best solution for your cloud environment.
 {: shortdesc}
 
 ## {{site.data.keyword.cis_short_notm}} architecture and workload isolation
@@ -44,7 +44,6 @@ Non-proxied requests go directly from the client to the requested resource's ori
 {: #dependencies-ibmcloud}
 
 Review the {{site.data.keyword.cloud_notm}} services that {{site.data.keyword.cis_full}} connects to or uses.
-{: shortdesc}
 
 ### Critical dependencies
 {: #ibmcloud-critical-dependencies}
@@ -79,7 +78,6 @@ The following dependencies of {{site.data.keyword.cis_full_notm}} are considered
 {: #dependencies-3rd-party}
 
 Review the list of third-party services that {{site.data.keyword.containerlong_notm}} connects to over the public network.
-{: shortdesc}
 
 ### Critical dependencies
 {: #3rd-critical-dependencies}

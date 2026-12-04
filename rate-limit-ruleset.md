@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: rate limiting, rules, rulesets, waf
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Rate-limiting rulesets
+# Rate-limiting rulesets in {{site.data.keyword.cis_short_notm}}
 {: #rate-limit-rules}
 
-Use rate-limiting rules to define rate limits for requests matching an expression, as well as the action to perform when those rate limits are reached.
+Learn how to define rate limits for requests matching specific expressions and actions to perform when those limits are reached on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 ## Rule parameters

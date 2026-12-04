@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: log pull, logpull
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using the Logpull service
+# Accessing request logs with the Logpull service
 {: #logpull}
 
-IBM customers can access the Logpull service on Enterprise accounts. This service allows users to consume request logs over HTTP using the [Logpull command](/docs/cis?topic=cis-cis-cli#logpull-section). These logs contain data related to the connecting client, the request path through the network, and the response from the origin web server. Users can query for logs starting from 1 minute in the past (relative to the actual time that you make the query).
+Learn how to use the Logpull service with {{site.data.keyword.cloud_notm}} Enterprise accounts to consume request logs over HTTP and troubleshoot issues. This service allows users to consume request logs over HTTP using the [Logpull command](/docs/cis?topic=cis-cis-cli#logpull-section). These logs contain data related to the connecting client, the request path through the network, and the response from the origin web server. Users can query for logs starting from 1 minute in the past (relative to the actual time that you make the query).
 {: shortdesc}
 
 ## Enabling log retention

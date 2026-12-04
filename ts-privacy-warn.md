@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-07-17"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #troubleshooting-cis-privacy-warning}
 {: troubleshoot}
 
-The certificates issued by {{site.data.keyword.cis_short_notm}} cover the root domain (`example.com`) and one level of subdomain (`*.example.com`).
+Learn why privacy warnings appear when accessing certain subdomains and how {{site.data.keyword.cis_short_notm}} certificate issuance works for root and subdomain levels. The certificates issued by {{site.data.keyword.cis_short_notm}} cover the root domain (`example.com`) and one level of subdomain (`*.example.com`).
 {: shortdesc}
 
 A privacy warning appears in your browser if your new certificate has not yet been issued.

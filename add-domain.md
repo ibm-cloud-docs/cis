@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: domains
 
@@ -12,9 +12,12 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring a full (authoritative) zone
+# Configuring a full authoritative DNS zone in {{site.data.keyword.cis_short_notm}}
 {: #full-authoritative-zone}
 {: ui}
+
+Delegate DNS authority to {{site.data.keyword.cis_full}} by updating your domain's name servers for a full setup, applicable to root or subdomains.
+{: shortdesc}
 
 A "full setup" delegates DNS authority to CIS. You update your domain’s name servers at your registrar so CIS becomes the authoritative DNS provider for your domain. This can be applied to a root domain (`example.com`) or a subdomain (`sub.example.com`) if needed.
 

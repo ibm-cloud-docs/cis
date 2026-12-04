@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: managed rules, rulesets, waf, owasp
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About WAF managed rules
+# About WAF managed rules in {{site.data.keyword.cis_short_notm}}
 {: #managed-rules-overview}
 
-You can use managed rules to deploy pre-configured managed rulesets that provide immediate protection against the following threats:
+Use WAF managed rules to deploy pre-configured rulesets that provide immediate protection against various threats, including zero-day vulnerabilities.
 {: shortdesc}
 
 * Zero-day vulnerabilities

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-05-11"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #ts-err-origin-adress-error}
 {: troubleshoot}
 
-The `Origin address is not globally routable` error occurs when the configured origin is not reachable from the CIS global network.
+Learn how to fix the origin address is not globally routable error in {{site.data.keyword.cis_full}} by configuring a publicly routable IP address or hostname for your origin.
 {: shortdesc}
 
 CIS validates origin addresses when you add them to a load balancer pool. CIS routes traffic and runs health checks from its public global network. Because of this, the origin must use a publicly routable IP address or hostname.

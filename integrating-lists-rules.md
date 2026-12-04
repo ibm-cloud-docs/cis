@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-07-29"
+  years: 2018, 2026
+lastupdated: "2026-12-04"
 
 keywords: integrating lists
 subcollection: cis
@@ -11,10 +11,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Integrating lists in rules
+# Using lists in {{site.data.keyword.cis_short_notm}} firewall rules for efficient management
 {: #integrating-lists-in-rules}
 
-CIS allows you to use lists in firewall expressions for more efficient rule management. Lists allow you to create a group of items and refer to them collectively, by name, in your expressions. Each list type supports items of a specific data type. All items in a list must have the same data type. Learn how to use these lists within the CIS dashboard and API to enhance security and streamline rule creation.
+Learn how to integrate lists in {{site.data.keyword.cis_short_notm}} firewall expressions to enhance security and streamline rule creation using the {{site.data.keyword.cis_short_notm}} dashboard and API. Lists allow you to create a group of items and refer to them collectively, by name, in your expressions. Each list type supports items of a specific data type. All items in a list must have the same data type.
 {: shortdesc}
 
 ## Expression Builder

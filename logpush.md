@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing Logpush jobs
+# Configuring Logpush jobs in {{site.data.keyword.cis_short_notm}}
 {: #logpush}
 
-{{site.data.keyword.cis_full}} Enterprise-level plans have access to detailed logs of HTTP, DNS, and Range requests, as well as firewall events for their domains. These logs are helpful for debugging and analytics, especially when combined with other data sources, such as ingress or application server logs at the origin.
+Learn how to create and manage Logpush jobs for detailed HTTP, DNS, and Range request logs, as well as firewall events in {{site.data.keyword.cis_full}}. These logs are helpful for debugging and analytics, especially when combined with other data sources, such as ingress or application server logs at the origin.
 {: shortdesc}
 
 ## Before you begin

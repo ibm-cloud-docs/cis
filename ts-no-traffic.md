@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2024
-lastupdated: "2024-07-17"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -19,6 +19,9 @@ content-type: troubleshoot
 {: troubleshoot}
 {: help}
 {: support}
+
+Resolve network traffic issues in {{site.data.keyword.cis_full}} by checking CNAME redirects and DNS propagation delays.
+{: shortdesc}
 
 You don't see any network traffic.
 {: tsSymptoms}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-22"
+lastupdated: "2026-12-04"
 
 keywords: waf
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up and tuning CIS WAF security
+# Configuring {{site.data.keyword.cis_short_notm}} WAF for enhanced security
 {: #waf-configuration}
 
-Cloud Internet Services (CIS) inspects incoming web and API traffic and blocks unwanted requests using predefined rulesets. This topic walks you through the initial steps to configure the Web Application Firewall (WAF) and quickly enable protection against the most common web attacks.
+Learn how to set up and tune {{site.data.keyword.cis_short_notm}} WAF security to protect your web applications from common attacks using predefined rulesets and custom rules. Cloud Internet Services (CIS) inspects incoming web and API traffic and blocks unwanted requests using predefined rulesets. This topic walks you through the initial steps to configure the Web Application Firewall (WAF) and quickly enable protection against the most common web attacks.
 {: shortdesc}
 
 **Attention**: When performing a _penetration test (pentest)_, start with the most restrictive WAF configuration to evaluate the full defensive capabilities of CIS. To achieve this, configure the following settings:

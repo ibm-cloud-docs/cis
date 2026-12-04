@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-02-06"
+lastupdated: "2026-12-04"
 
 keywords: ddos, distributed denial of service, Attack Concepts, Application layer attacks 
 subcollection: cis
@@ -11,10 +11,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About DDoS protection in CIS
+# DDoS protection in {{site.data.keyword.cis_short_notm}}
 {: #about-ddos}
 
-CIS provides DDoS protection through DNS ingestion, traffic inspection, unlimited mitigation, and integrated Layer‑7 security features.
+Learn about {{site.data.keyword.cis_full}} DDoS protection, featuring DNS ingestion, traffic inspection, and unlimited mitigation to secure your applications.
 {: shortdesc} 
 
 ## How CIS ingests and protects traffic

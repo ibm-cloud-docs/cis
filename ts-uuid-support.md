@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-02-27"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -18,7 +18,7 @@ content-type: troubleshoot
 {: #uuid-support}
 {: troubleshoot}
 
-When investigating CLI-related issues, effective traceability depends on receiving complete and properly formatted request data. The new `X-Request-ID` header in the CIS CLI improves transparency and traceability across systems, making it easier for IBM Support to pinpoint and resolve issues efficiently.
+Improve issue resolution with {{site.data.keyword.cloud_notm}} support by tracing CLI API requests using the X-request-ID header, enhancing transparency and traceability. When investigating CLI-related issues, effective traceability depends on receiving complete and properly formatted request data. The new `X-Request-ID` header in the CIS CLI improves transparency and traceability across systems, making it easier for IBM Support to pinpoint and resolve issues efficiently.
 {: shortdesc}
 
 IBM Support might encounter difficulty tracing specific CLI-initiated API calls if the necessary request identifiers are missing from the logs you share.

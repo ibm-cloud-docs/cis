@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Origin rules settings
+# Origin rules settings in {{site.data.keyword.cis_short_notm}}
 {: #origin-available-settings}
+
+Learn how to configure origin rules settings in {{site.data.keyword.cloud_notm}}, including host header, server name indication, and DNS record overrides.
+{: shortdesc}
 
 You can configure the following settings in an origin rule.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 subcollection: cis
 
@@ -10,10 +10,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Traffic sequencing
+# Traffic sequencing in {{site.data.keyword.cis_short_notm}}
 {: #traffic-sequencing}
 
-Traffic sequencing refers to the order in which {{site.data.keyword.cis_full}} processes incoming web traffic. Understanding this sequence helps clarify how CIS applies different security and performance features, such as DDoS protection, firewall rules, and edge functions.
+Learn how {{site.data.keyword.cis_full}} processes incoming web traffic and applies security and performance features like DDoS protection and other edge features. Understanding this sequence helps clarify how CIS applies different security and performance features, such as DDoS protection, firewall rules, and edge functions.
 {: shortdesc}
 
 When you work with {{site.data.keyword.cis_short_notm}}, it can sometimes be confusing to know the order in which different operations are applied to your traffic. For example, whether firewall rules run before edge functions or page rules. Traffic typically flows through CIS in the following order:

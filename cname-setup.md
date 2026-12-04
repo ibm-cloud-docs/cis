@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring a partial (CNAME) zone
+# Configuring a partial CNAME zone in {{site.data.keyword.cis_short_notm}}
 {: #cname-setup}
 
-A partial or CNAME setup allows you to use reverse proxy while you maintain your primary and authoritative DNS provider. 
+Learn how to set up a partial or CNAME zone in {{site.data.keyword.cis_full}}, allowing you to use reverse proxy while maintaining your primary DNS provider.
 {: shortdesc}
 
 This configuration is useful when you can't change your authoritative DNS provider and want to proxy only individual subdomains through the global network. 

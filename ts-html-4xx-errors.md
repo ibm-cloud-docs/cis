@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Troubleshooting 400 class errors
+# Troubleshooting 400 class errors in {{site.data.keyword.cis_short_notm}}
 {: #html-4xx-errors}
 {: troubleshoot}
 
-The 4xx class error code responses occur when an issue is at the client end, and is potentially a network issue.
+Resolve 400 class error code responses on {{site.data.keyword.cloud_notm}}, typically caused by client-side issues or network problems.
 {: shortdesc}
 
 * 4xx codes can be used as a response to any request method.

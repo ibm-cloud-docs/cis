@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud Internet Services, IBM CIS application, CIS
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Getting started with {{site.data.keyword.cis_full_notm}}
 {: #getting-started}
 
-{{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) is a cloud-native solution that helps protect and optimize your internet-facing applications. Powered by Cloudflare’s global network, CIS acts as a reverse proxy to help secure traffic, improve performance, and maintain availability.
+Learn how to get started with {{site.data.keyword.cis_full}} to protect and optimize your internet-facing applications with Cloudflare's global network. Powered by Cloudflare’s global network, CIS acts as a reverse proxy to help secure traffic, improve performance, and maintain availability.
 {: shortdesc}
 
 CIS delivers three essential benefits:

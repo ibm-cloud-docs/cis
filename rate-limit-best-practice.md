@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-24"
+lastupdated: "2026-12-04"
 
 keywords: HA for CIS, DR for CIS, CIS recovery time objective, CIS recovery point objective
 
@@ -13,8 +13,11 @@ subcollection: cis
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Rate limiting best practices
+# Rate limiting best practices in {{site.data.keyword.cis_short_notm}}
 {: #rate-limit-best}
+
+Learn how to configure rate limiting on {{site.data.keyword.cloud_notm}} to protect your resources and APIs from abuse and excessive traffic.
+{: shortdesc}
 
 The following sections cover typical rate limiting configurations for common use cases. You can combine the provided example rules and adjust them to your own scenario.
 

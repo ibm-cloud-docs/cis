@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: change log for cloud internet services API, updates to CIS API
 
@@ -17,7 +17,7 @@ content-type: release-note
 # {{site.data.keyword.cis_short_notm}} API change log
 {: #api-change-log}
 
-In this change log, you can learn about the latest changes, improvements, and updates for the [{{site.data.keyword.cis_full_notm}} API](/docs/apis/cis). The change log lists changes that have been made, ordered by the date they were released. Changes to existing API versions are designed to be compatible with existing client applications.
+Stay up to date with the latest changes, improvements, and updates for the {{site.data.keyword.cis_full}} API. Learn about new features, such as AI Security for Apps. The change log lists changes that have been made, ordered by the date they were released. Changes to existing API versions are designed to be compatible with existing client applications.
 {: shortdesc}
 
 

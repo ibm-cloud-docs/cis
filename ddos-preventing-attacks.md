@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-02-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Preventing DDoS attacks
 {: #preventing-ddos-attacks}
 
-An effective way to prevent DDoS attacks targeting your web servers is to reduce the requests that reach those servers. Requests can come to your origin server from your web application and from direct connections to the server itself.
+Learn how to prevent DDoS attacks on your {{site.data.keyword.cloud_notm}} web servers by reducing requests to your origin server using caching, WAF, and more. Requests can come to your origin server from your web application and from direct connections to the server itself.
 {: shortdesc}
 
 ![Request paths](images/ddos0overview.svg "Request path options"){: caption="The paths requests can take to your servers" caption-side="bottom"}

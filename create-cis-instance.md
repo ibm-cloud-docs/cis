@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-02-06"
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud Internet Services, IBM CIS application, CIS
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-#  Creating a CIS instance
+# Creating a {{site.data.keyword.cis_short_notm}} instance
 {: #create-cis-instance}
+
+Learn how to create a {{site.data.keyword.cis_short_notm}} instance on {{site.data.keyword.cloud_notm}}. Follow step-by-step instructions to provision and configure your instance.
+{: shortdesc}
 
 
 

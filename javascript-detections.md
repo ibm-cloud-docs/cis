@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2025
-lastupdated: "2025-02-24"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# JavaScript detections
+# JavaScript detections in {{site.data.keyword.cis_short_notm}}
 {: #javascript-detections}
+
+Learn about JavaScript detections in {{site.data.keyword.cis_full}} and how to enable or enforce them for bot management.
+{: shortdesc}
 
 {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) bot features include JavaScript detections. A small amount of JavaScript is injected into client devices using [Google’s Picasso fingerprinting technique](https://research.google/pubs/picasso-lightweight-device-class-fingerprinting-for-web-clients/){: external}. Picasso results are factored into bot scores and help {{site.data.keyword.cis_short_notm}} classify traffic as automated or human. `BotScoreSrc: Not Computed` and a score of `0` are relevant to Picasso JavaScript Fingerprinting requests. These requests are exempt from being blocked by any firewall rules.
 

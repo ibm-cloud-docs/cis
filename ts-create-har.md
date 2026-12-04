@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: HAR files, HAR, HTTP Archive
 
@@ -19,7 +19,7 @@ content-type: troubleshoot
 {: #generate-har-files}
 {: troubleshoot}
 
-When diagnosing issues in {{site.data.keyword.cis_full_notm}}, it's often necessary to capture a detailed record of your browser’s interaction with a web page. This record, called an HTTP Archive (HAR) file, logs requests and responses between your browser and the server. HAR files help IBM support engineers pinpoint performance issues, failed requests, and configuration problems.
+Learn how to capture a detailed record of your browser's interaction with a web page by generating a HAR file to help diagnose issues in {{site.data.keyword.cloud_notm}}. This record, called an HTTP Archive (HAR) file, logs requests and responses between your browser and the server. HAR files help IBM support engineers pinpoint performance issues, failed requests, and configuration problems.
 {: shortdesc}
 
 HAR files can contain sensitive data such as cookies, authentication tokens, passwords, or payment details. Before sharing the file with IBM support, carefully review its contents in a text editor and remove any confidential information.

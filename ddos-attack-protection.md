@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,9 +12,12 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# HTTP DDoS Attack Protection managed ruleset
+# HTTP DDoS Attack Protection managed ruleset in {{site.data.keyword.cis_short_notm}}
 {: #http-ddos}
 {: api}
+
+Learn how to configure the HTTP DDoS attack protection managed ruleset in {{site.data.keyword.cis_full}} to detect and mitigate layer 7 DDoS attacks.
+{: shortdesc}
 
 The CIS HTTP DDoS Attack Protection managed ruleset is a set of pre-configured rules that are designed to detect and mitigate known Layer 7 (application-layer) DDoS attack vectors across the CIS global network.
 

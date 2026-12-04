@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with WAF custom rules
+# Creating and managing WAF custom rules in {{site.data.keyword.cis_short_notm}}
 {: #about-waf-custom-rules}
 
-WAF custom rules offer power and flexibility by targeting HTTP traffic and applying custom criteria to block, challenge, log, or allow certain requests.
+Learn how to create, update, and manage custom WAF rules on {{site.data.keyword.cloud_notm}} to control HTTP traffic and enhance security. WAF custom rules offer power and flexibility by targeting HTTP traffic and applying custom criteria to block, challenge, log, or allow certain requests.
 {: shortdesc}
 
 You can create many types of WAF custom rules. However, the number of active rules on your site is limited by your customer plan. For more information on entitlements, see [Comparing CIS plans](/docs/cis?topic=cis-cis-plan-comparison).

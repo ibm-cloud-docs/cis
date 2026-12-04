@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: graphql
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up GraphQL
+# Setting up GraphQL in {{site.data.keyword.cis_short_notm}}
 {: #graphql}
 
-GraphQL is a query language for APIs. You can run queries on a single `/graphql` endpoint. GraphiQL uses a built-in introspection system to expose information through the schema.
+Learn how to set up and query GraphQL on {{site.data.keyword.cloud_notm}}. Discover how to use GraphiQL to explore the schema and test queries for the GraphQL endpoint. You can run queries on a single `/graphql` endpoint. GraphiQL uses a built-in introspection system to expose information through the schema.
 {: shortdesc}
 
 GraphQL analytics API endpoint is only available for Enterprise-level plans.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 subcollection: cis
 
@@ -10,10 +10,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using fields, functions, and expressions
+# Configuring WAF custom rules with fields and expressions
 {: #fields-functions-expressions}
 
-Along with actions, fields and expressions are the building blocks of WAF custom rules. These elements work together to define the criteria for matching a custom rule.
+Learn how to use fields, functions, and expressions to define custom rules for {{site.data.keyword.cloud_notm}} web application firewall (WAF) to match specific HTTP requests. These elements work together to define the criteria for matching a custom rule.
 {: shortdesc}
 
 ## Fields

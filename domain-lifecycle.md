@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-03"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Domain lifecycle and state transitions
+# Domain lifecycle and state transitions in {{site.data.keyword.cis_short_notm}}
 {: #domain-lifecycle-concepts}
 
-Domains that are configured in {{site.data.keyword.cis_short_notm}} begin in **Pending** state, and become **Active** after the domain's authoritative name servers are configured correctly at the DNS provider or registrar.
+Learn about the lifecycle of domains in {{site.data.keyword.cis_full}}, from pending to active states, and the transitions that occur based on DNS configuration. Domains that are configured in {{site.data.keyword.cis_short_notm}} begin in **Pending** state, and become **Active** after the domain's authoritative name servers are configured correctly at the DNS provider or registrar.
 {: shortdesc}
 
 The following diagram shows a sample domain lifecycle, with labels that correspond to the list of domain state transitions:

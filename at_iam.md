@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-19"
+lastupdated: "2026-12-04"
 
 keywords: IBM Cloud, observability
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# IAM and Activity Tracker actions by API
+# IAM and Activity Tracker actions by API method
 {: #at_iam_CIS}
 
-List of IAM actions and Activity Tracker actions by API method.
+List of IAM actions and activity tracker actions by API method for {{site.data.keyword.cloud_notm}} services, including DNS domains and records management.
 {: shortdesc}
 
 

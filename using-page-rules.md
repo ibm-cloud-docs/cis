@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using page rules
+# Configuring page rules for security and performance in {{site.data.keyword.cis_short_notm}}
 {: #use-page-rules}
 
-A page rule specifies settings and values that you can apply to a specific URL pattern that references your domain. Page rules help you manage security, performance, and reliability based on each individual URL in your site. The following table describes the page rules that are available to customers, the behaviors they produce, and any special considerations you should keep in mind before you use them.
+Learn how to use page rules to manage security, performance, and reliability for your domain by applying specific settings and values to URL patterns. The following table describes the page rules that are available to customers, the behaviors they produce, and any special considerations you should keep in mind before you use them.
 {: shortdesc}
 
 ## Security

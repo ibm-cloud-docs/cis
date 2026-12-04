@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring alert policies
+# Configuring alert policies in {{site.data.keyword.cis_full_notm}}
 {: #configuring-policies}
 
-{{site.data.keyword.cis_full}} provides customizable alert policies that notify you when specific events or conditions occur within your account. You can set up these alerts using the IBM Cloud console, CLI, or API, enabling proactive monitoring and faster response times.
+Learn how to set up customizable alert policies in {{site.data.keyword.cis_full}} using the console, CLI, or API to enable proactive monitoring and faster response. {{site.data.keyword.cis_full}} provides customizable alert policies that notify you when specific events or conditions occur within your account.
 {: shortdesc}
 
 To send alerts to external systems, see [Configuring webhooks](/docs/cis?topic=cis-configuring-webhooks).

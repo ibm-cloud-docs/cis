@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords: range application, tls encryption, global tcp proxy
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating Range applications
+# Creating Range applications in {{site.data.keyword.cis_short_notm}}
 {: #cis-range}
 
-Creating a Range application involves configuring how traffic is routed to your origin servers, with support for specifying protocols, origin settings, and advanced features like TLS termination and custom rules. You can add a Range application by using the CIS console or API.
+Learn how to create and configure Range applications in {{site.data.keyword.cis_short_notm}}, including setting up protocols, origin settings, and advanced features like TLS. Creating a Range application involves configuring how traffic is routed to your origin servers, with support for specifying protocols, origin settings, and advanced features like TLS termination and custom rules. You can add a Range application by using the CIS console or API.
 {: shortdesc}
 
 Range is only available to Enterprise customers for an additional cost, and is priced per bandwidth usage.

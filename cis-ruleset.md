@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.cis_short_notm}} rulesets
+# {{site.data.keyword.cis_short_notm}} rulesets for WAF
 {: #cis-rule-sets}
+
+Learn how to configure {{site.data.keyword.cis_short_notm}} rulesets for {{site.data.keyword.cloud_notm}} WAF security, including ruleset options and configuration best practices for your technology stack.
+{: shortdesc}
 
 Select **View {{site.data.keyword.cis_short_notm}} rules** to reveal the rulesets of this package. rulesets are as follows:
 

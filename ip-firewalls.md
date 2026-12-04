@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords: ip firewall, ip rules, user agent blocking, domain lockdown
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# IP firewalls
+# IP firewalls in {{site.data.keyword.cis_short_notm}}
 {: #cis-ip-firewall}
+
+Learn how to control traffic with IP firewalls and custom rules in {{site.data.keyword.cis_full}}, enhancing security and flexibility for your domains and applications.
+{: shortdesc}
 
 Legacy IP firewall rules are still supported, but custom rules provide greater flexibility and control. You can accomplish 99.99% or more of IP rule use cases using custom rules, along with advanced features like rule sequencing, custom responses, and detailed logging. For new configurations, use [custom rules](/docs/cis?topic=cis-custom-rules-overview) whenever possible.
 {: attention}

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-17"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Querying Edge Functions metrics with GraphQL
+# Querying edge function metrics with GraphQL
 {: #graphql-edge-func}
 
-This example uses the GraphQL Analytics API to query for Edge Functions Metrics over a specified time period. You can query up to one week of data for dates up to three months ago.
+Learn how to use the GraphQL analytics API to query edge functions metrics over a specified time period on {{site.data.keyword.cloud_notm}}. You can query up to one week of data for dates up to three months ago.
 {: shortdesc}
 
 The following API call requests an Edge Functions script's metrics over a one day period, and outputs the requested fields. Adjust the `datetimeStart`, `datetimeEnd`, `accountTag`, and `scriptName` variables as needed.

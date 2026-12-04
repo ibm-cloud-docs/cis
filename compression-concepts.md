@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-01-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Compression and optimization
+# Compression and optimization in {{site.data.keyword.cis_short_notm}}
 {: #compression-concepts}
 
-{{site.data.keyword.cis_full}} uses GZIP and Brotli compression for various content types to improve page load times. Compression is applied based on the browser’s `User-Agent`.
+Improve page load times with {{site.data.keyword.cis_full}} using GZIP and Brotli compression for various content types based on the browser's user-agent. Compression is applied based on the browser’s `User-Agent`.
 {: shortdesc}
 
 If you already use GZIP, CIS accepts your settings as long as the appropriate headers are passed in the server response.

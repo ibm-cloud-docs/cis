@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-24"
+lastupdated: "2026-12-04"
 
 keywords: Ray ID, RayID, log lookup, request logs, logpull
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Looking up logs by Ray ID
+# Investigating requests with Ray ID log lookup
 {: #log-lookup-rayid}
 
-Enterprise accounts can retrieve the log event that is associated with a specific Ray ID. Use the Ray ID from a response to investigate a request that passed through {{site.data.keyword.cis_full_notm}}.
+Use the Ray ID from a response to investigate a request that passed through {{site.data.keyword.cis_full}} with log lookup capabilities for Enterprise plans. Enterprise accounts can retrieve the log event that is associated with a specific Ray ID.
 {: shortdesc}
 
 ## Before you begin

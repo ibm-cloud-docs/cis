@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting session affinity
+# Configuring session affinity in {{site.data.keyword.cis_short_notm}}
 {: #session-affinity}
 
-Loading a website usually requires fetching multiple assets from a web server. {{site.data.keyword.cis_short_notm}} session affinity minimizes redundant network requests by automatically directing requests from the same client to the same origin web server.
+Learn how to set up session affinity for {{site.data.keyword.cis_full}} to minimize redundant network requests and direct client requests to the same origin web server. Loading a website usually requires fetching multiple assets from a web server.
 {: shortdesc}
 
 {{site.data.keyword.cis_short_notm}} sets a cookie on the initial response to the client. Using the cookie in subsequent client requests ensures those requests are sent to the same origin, unless the origin is unavailable.

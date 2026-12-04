@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Composing a query in GraphiQL
+# Composing GraphQL queries with GraphiQL in {{site.data.keyword.cis_short_notm}}
 {: #compose-query-graphiql}
 
-You can use a GraphiQL client to compose and execute a GraphQL query.
+Learn how to use GraphiQL to compose and execute GraphQL queries in {{site.data.keyword.cloud_notm}}, including setting up queries and choosing datasets.
 {: shortdesc}
 
 ## Setting up a query and choosing a dataset

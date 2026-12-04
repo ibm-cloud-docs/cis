@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-17"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: data encryption in cis, data storage for cis, data deletion for cis, data in cis, data security in cis
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Securing your data in {{site.data.keyword.cis_short_notm}}
+# Securing your data with {{site.data.keyword.cis_full_notm}}
 {: #mng-data}
 
-To ensure that you can securely manage your data when you use {{site.data.keyword.cis_full}}, it is important to know exactly what data is stored and encrypted and how to delete any stored personal data.
+Learn how to manage and secure your data with {{site.data.keyword.cis_full}}, including data storage, encryption, and deletion procedures. To ensure that you can securely manage your data when you use {{site.data.keyword.cis_full}}, it is important to know exactly what data is stored and encrypted and how to delete any stored personal data.
 {: shortdesc}
 
 ## How your data is stored and encrypted in {{site.data.keyword.cis_short_notm}}

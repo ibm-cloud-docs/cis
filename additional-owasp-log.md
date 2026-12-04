@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-06-18"
+lastupdated: "2026-12-04"
 
 keywords: OWASP logging
 
@@ -15,7 +15,7 @@ subcollection: cis
 # Enabling enhanced OWASP event logging
 {: #additional-owasp-logging}
 
-To gain deeper insight into potential threats, you can enable logging for all OWASP events that contribute to the overall threat score, not just those events that exceed the configured sensitivity threshold. Enabling enhanced OWASP logging gives you a more complete view of security activity, which helps with analysis, tuning, and audits.
+Gain deeper insight into potential threats by enabling logging for all OWASP events that contribute to the overall threat score, enhancing security. Enabling enhanced OWASP logging gives you a more complete view of security activity, which helps with analysis, tuning, and audits.
 {: shortdesc}
 
 By default (when disabled), only OWASP events that cross the configured sensitivity threshold are logged.

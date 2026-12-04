@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords: performance, best practices
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing your {{site.data.keyword.cis_short_notm}} deployment for best performance
+# Optimizing your {{site.data.keyword.cis_short_notm}} deployment for performance
 {: #manage-your-cis-deployment-for-best-performance}
 
-{{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) can provide the fastest experience for your customers because it optimizes your images, and it stores your web content as near as possible to your end-users. Your content is loaded from proxied edge servers (which reduces latency).
+Maximize your website's speed and user experience with {{site.data.keyword.cis_full}} by optimizing images, caching content, and leveraging edge capabilities. {{site.data.keyword.cis_full}} ({{site.data.keyword.cis_short_notm}}) can provide the fastest experience for your customers because it optimizes your images, and it stores your web content as near as possible to your end-users. Your content is loaded from proxied edge servers (which reduces latency).
 {: shortdesc}
 
 With {{site.data.keyword.cis_short_notm}}, you can enhance your site's performance further by using best practices to speed up the loading of your web content. Here are some specific best practices for enhancing the performance of your web content within {{site.data.keyword.cis_short_notm}}. 

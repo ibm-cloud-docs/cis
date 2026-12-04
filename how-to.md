@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Exploring the CIS console
+# Getting started with the {{site.data.keyword.cis_short_notm}} console
 {: #manage-your-cis-deployment}
 
-You'll begin by using the Overview page as your working base of operations. It shows all of the current parameters for your deployment.
+Learn how to use the {{site.data.keyword.cis_short_notm}} console to manage your deployment, configure DNS, and set up caching on {{site.data.keyword.cloud_notm}}. You'll begin by using the Overview page as your working base of operations. It shows all of the current parameters for your deployment.
 {: shortdesc}
 
 After you've set up your DNS and configured it, you are ready to go!

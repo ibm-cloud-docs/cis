@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-01-24"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -19,6 +19,9 @@ content-type: troubleshoot
 {: troubleshoot}
 {: help}
 {: support}
+
+Learn how to protect your site from DDoS attacks by enabling defense mode, configuring DNS records, and avoiding rate limiting on {{site.data.keyword.cloud_notm}}.
+{: shortdesc}
 
 Your site is under DDoS attack.
 {: tsCauses}

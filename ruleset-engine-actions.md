@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-02-28"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Ruleset Engine rules language
+# Ruleset engine rules language in {{site.data.keyword.cis_short_notm}}
 {: #cis-ruleset-engine}
 
-The {{site.data.keyword.cis_short_notm}} Ruleset Engine rules language is a flexible and intuitive specification for building rule expressions. Based on the [Wireshark display filters](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html){: external}, the rules language allows you to precisely target HTTP requests with a syntax and semantics familiar to security engineers.
+Learn about the {{site.data.keyword.cis_short_notm}} ruleset engine rules language, a flexible specification for building rule expressions based on Wireshark display filters to target HTTP requests. Based on the [Wireshark display filters](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html){: external}, the rules language allows you to precisely target HTTP requests with a syntax and semantics familiar to security engineers.
 {: shortdesc}
 
 ## Ruleset Engine rules actions

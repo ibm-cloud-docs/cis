@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Third-party services and DDoS protection
+# Third-party services and DDoS protection in {{site.data.keyword.cis_short_notm}}
 {: #third-party-ddos}
+
+Learn how to use third-party services like CDNs, VPNs, and NAT devices with {{site.data.keyword.cis_full}} while maintaining strong DDoS protection.
+{: shortdesc}
 
 When you integrate third-party services, such as Content Delivery Networks (CDNs), VPNs, or NAT devices with CIS, it is important to understand how these components interact with Distributed Denial of Service (DDoS) protection systems. The following sections describe recommended configuration settings and adjustments to DDoS rules to make sure that these services work seamlessly together. The goal is to maintain strong traffic filtering, reduce potential risks, and avoid any negative impact on performance.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using Defense mode for DDoS attacks
+# Activating defense mode to mitigate DDoS attacks in {{site.data.keyword.cis_short_notm}}
 {: #defense-mode-attack-ddos}
 
-When your site is under a DDoS attack, you can switch on defense mode to quickly mitigate the attack. Defense mode uses additional security checks to help mitigate Layer 7 DDoS attacks, allowing validated users through while blocking suspicious traffic. The following guidance explains how to apply defense mode at the domain or page level and what to expect when it is enabled.
+Learn how to enable defense mode on {{site.data.keyword.cloud_notm}} to quickly mitigate DDoS attacks, allowing validated users through while blocking suspicious traffic. The following guidance explains how to apply defense mode at the domain or page level and what to expect when it is enabled.
 {: shortdesc}
 
 To set your entire domain in defense mode when you are under attack, turn on “Defense mode" from the CIS **Overview** page. When enabled:

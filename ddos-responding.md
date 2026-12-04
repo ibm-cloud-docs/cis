@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Responding to DDoS attacks
+# Responding to DDoS attacks in {{site.data.keyword.cis_short_notm}}
 {: #responding-to-ddos-attacks}
 
-The CIS network automatically mitigates large DDoS attacks, but these attacks can still affect your application. All users should perform the following steps to better secure their application.
+Learn how to protect your application from DDoS attacks by configuring {{site.data.keyword.cis_short_notm}} settings, deploying WAF custom rules, and limiting inbound traffic on {{site.data.keyword.cloud_notm}}. The CIS network automatically mitigates large DDoS attacks, but these attacks can still affect your application. All users should perform the following steps to better secure their application.
 {: shortdesc}
 
 1. Make sure the `ruleset_phase` parameter (with `ddos_l7`) in the [Ruleset API](/docs/apis/cis#get-zone-entrypoint-ruleset) is set to the default settings (high sensitivity level and mitigation actions) for optimal DDoS activation.

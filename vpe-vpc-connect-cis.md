@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: vpe, virtual private endpoints
 
@@ -12,10 +12,10 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using virtual private endpoints for VPC to privately connect to {{site.data.keyword.cis_short_notm}}
+# Connecting to {{site.data.keyword.cis_short_notm}} with VPC virtual private endpoints
 {: #vpe-connection-cis}
 
-{{site.data.keyword.cloud}} Virtual Private Endpoints (VPE) for VPC enables private connectivity from your VPC network to {{site.data.keyword.cis_short_notm}} by using the IP addresses of your choosing that are allocated from a subnet within your VPC.
+Use {{site.data.keyword.cloud_notm}} virtual private endpoints for VPC to establish private connectivity to {{site.data.keyword.cis_short_notm}}, controlling private addressing within your cloud environment. {{site.data.keyword.cloud}} Virtual Private Endpoints (VPE) for VPC enables private connectivity from your VPC network to {{site.data.keyword.cis_short_notm}} by using the IP addresses of your choosing that are allocated from a subnet within your VPC.
 {: shortdesc}
 
 VPEs are virtual IP interfaces that are bound to an endpoint gateway created on a per service, or service instance, basis (depending on the service operation model). VPEs are virtual IP interfaces that are bound to an endpoint gateway created on a per service, or service instance, basis (depending on the service operation model). The endpoint gateway is a virtualized component that scales horizontally, is redundant, highly available, and spans all availability zones in your VPC. VPE gateways enable communication between virtual server instances in your VPC and cloud services. VPE for VPC gives you the experience of controlling all the private addressing within your cloud. For more information, see [About virtual private endpoint gateways](/docs/vpc?topic=vpc-about-vpe).

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: managed lists
 
@@ -12,8 +12,11 @@ subcollection: cis
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using managed lists
+# Using managed lists in {{site.data.keyword.cis_short_notm}}
 {: #using-managed-lists}
+
+Learn how to use {{site.data.keyword.cis_short_notm}} managed lists in rule expressions to enhance security with regularly updated IP threat intelligence.
+{: shortdesc}
 
 {{site.data.keyword.cis_short_notm}} provides managed lists you can use in rule expressions. These lists are regularly updated.
 
