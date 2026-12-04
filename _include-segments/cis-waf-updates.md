@@ -1,4 +1,30 @@
-﻿
+
+## WAF - WAF Release - Scheduled changes for 2026-12-08
+{: #waf-release-2026-12-08-schedule}
+
+**Published on:** Tue, 01 Dec 2026 00:00:00 GMT
+
+Announcement Date| Release Date| Release Behavior| Legacy Rule ID| Rule ID| Description| Comments
+---|---|---|---|---|---|---
+2026-12-01| 2026-12-08| Log| N/A| f1a746f1174646a79d25ecddc85ea8a1| Microsoft ASP.NET - Deserialization - CVE:[CVE-2026-131914 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-131914)| This is a new detection.
+2026-12-01| 2026-12-08| Log| N/A| 31b8e329876c46d2a278e2e96f1885f2| Atlassian - Arbitrary File Access - CVE:[CVE-2026-21589 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-21589) - Beta| This rule will be merged into the original rule "Atlassian - Arbitrary File Access - CVE:CVE-2026-21589 ↗︎" (ID: 272b2eec72c04313a6f0da2ee919cd31).
+
+## WAF - WAF Release - 2026-12-01
+{: #waf-release-2026-12-01}
+
+**Published on:** Tue, 01 Dec 2026 00:00:00 GMT
+
+This release introduces new detections and updates to existing production rules (both beta and older production rules).
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
+---|---|---|---|---|---|---
+Cloudflare Managed Ruleset| d6f6d394cb01400284cfb7971e7aed1e| N/A| Drupal - Anomaly:Header:X-Forwarded-For - CVE:[CVE-2018-14774 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2018-14774)| Block| Disabled| This rule is being deprecated.
+Cloudflare Managed Ruleset| 44131076d2fa41fb97c61ec2fd1bf420| N/A| Generic Rules - Remote Code Execution| Block| Block| This rule description is being updated to "Next.js - Remote Code Execution in Image Optimization"
+Cloudflare Managed Ruleset| d60e605ed36842df9ca0232f5ea9966d| N/A| Broken Access Control - Directory Traversal (Beta)| Log| Disabled| This rule is merged into the original rule "Broken Access Control - Directory Traversal" (ID: f2445b9131214302a11477a2cb14ded8).
+Cloudflare Managed Ruleset| 404d332215a44743bf3b812b7178209bb| N/A| Next.js - Dangerous File Upload - CVE:[CVE-2026-119347 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-119347)| Log| Disabled| This is a new detection.
+Cloudflare Managed Ruleset| 69ddac10162940f38fabcf658c710a44| N/A| Magento - Template Injection - CVE:[CVE-2026-103849 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-103849)| Log| Block| This is a new detection.
+Cloudflare Managed Ruleset| b8dacae3431048b7866b1b39ba332ed3| N/A| PHP - Code Injection #3| Log| Disabled| This is a new detection.
+
 ## WAF - WAF Release - Scheduled changes for 2026-12-01
 {: #waf-release-2026-12-01-schedule}
 
@@ -835,8 +861,6 @@ The detection populates the following fields. Use the [`any()`](https://develope
     * `cf.intel.ip.attacker_names` — known threat actors associated with the IP address.
     * `cf.intel.ip.attacker_countries` — source countries of the threat activity.
     * `cf.intel.ip.target_countries` — countries the IP address has targeted.
-
-
 
 For example, the following custom rule expression blocks requests from IP addresses associated with DDoS activity that have targeted France:
 
