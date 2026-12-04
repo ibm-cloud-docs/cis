@@ -25,18 +25,6 @@ Cloudflare Managed Ruleset| 404d332215a44743bf3b812b7178209bb| N/A| Next.js - Da
 Cloudflare Managed Ruleset| 69ddac10162940f38fabcf658c710a44| N/A| Magento - Template Injection - CVE:[CVE-2026-103849 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-103849)| Log| Block| This is a new detection.
 Cloudflare Managed Ruleset| b8dacae3431048b7866b1b39ba332ed3| N/A| PHP - Code Injection #3| Log| Disabled| This is a new detection.
 
-## WAF - WAF Release - Scheduled changes for 2026-12-01
-{: #waf-release-2026-12-01-schedule}
-
-**Published on:** Tues, 24 Nov 2026 00:00:00 GMT
-
-| Announcement Date | Release Date | Release Behavior | Legacy Rule ID | Rule ID | Description | Comments |
-| ----------------- | ------------ | ---------------- | -------------- | ------- | ----------- | -------- |
-| 2026-10-12 | 2026-12-01 | Log | N/A | d60e605ed36842df9ca0232f5ea9966d | Broken Access Control - Directory Traversal (Beta) | This rule will be merged into the original rule "Broken Access Control - Directory Traversal" (ID: f2445b9131214302a11477a2cb14ded8). |
-| 2026-11-03 | 2026-12-01 | Log | N/A | 404d332215a44743bf3b812b7178209b | Generic Rules - Dangerous File Upload | This is a new detection. |
-| 2026-11-24 | 2026-12-01 | Log | N/A | 69ddac10162940f38fabcf658c710a44 | Magento - Template Injection - CVE:[CVE-2026-103849 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-103849) | This is a new detection. |
-| 2026-11-24 | 2026-12-01 | Log | N/A | b8dacae3431048b7866b1b39ba332ed | PHP - Code Injection #3 | This is a new detection. |
-
 ## WAF - WAF Release - 2026-11-24 - Emergency
 {: #waf-release-2026-11-24-emergency}
 
