@@ -1,4 +1,4 @@
-
+﻿
 ## WAF - WAF Release - Scheduled changes for 2026-12-08
 {: #waf-release-2026-12-08-schedule}
 
@@ -21,7 +21,7 @@ Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comm
 Cloudflare Managed Ruleset| d6f6d394cb01400284cfb7971e7aed1e| N/A| Drupal - Anomaly:Header:X-Forwarded-For - CVE:[CVE-2018-14774 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2018-14774)| Block| Disabled| This rule is being deprecated.
 Cloudflare Managed Ruleset| 44131076d2fa41fb97c61ec2fd1bf420| N/A| Generic Rules - Remote Code Execution| Block| Block| This rule description is being updated to "Next.js - Remote Code Execution in Image Optimization"
 Cloudflare Managed Ruleset| d60e605ed36842df9ca0232f5ea9966d| N/A| Broken Access Control - Directory Traversal (Beta)| Log| Disabled| This rule is merged into the original rule "Broken Access Control - Directory Traversal" (ID: f2445b9131214302a11477a2cb14ded8).
-Cloudflare Managed Ruleset| 404d332215a44743bf3b812b7178209bb| N/A| Next.js - Dangerous File Upload - CVE:[CVE-2026-119347 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-119347)| Log| Disabled| This is a new detection.
+Cloudflare Managed Ruleset| 404d332215a44743bf3b812b7178209b| N/A| Next.js - Dangerous File Upload - CVE:[CVE-2026-119347 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-119347)| Log| Disabled| This is a new detection.
 Cloudflare Managed Ruleset| 69ddac10162940f38fabcf658c710a44| N/A| Magento - Template Injection - CVE:[CVE-2026-103849 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-103849)| Log| Block| This is a new detection.
 Cloudflare Managed Ruleset| b8dacae3431048b7866b1b39ba332ed3| N/A| PHP - Code Injection #3| Log| Disabled| This is a new detection.
 
