@@ -1,4 +1,23 @@
 ﻿
+## WAF - WAF Release - 2026-12-09 - Emergency
+{: #waf-release-2026-12-09-emergency}
+
+**Published on:** Wed, 09 Dec 2026 00:00:00 GMT
+
+This release introduces new Microsoft HTTP.sys and Microsoft ASP.NET security advisory mapped rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset. It also renames an existing rule in each ruleset to identify [CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748), with no change to its detection or action. Supplementary information around the security advisories covered is available through Zero Wire [iis2bleed: HTTP.sys over-read leaks IIS web.config and, on some sites, leads to code execution ↗︎](https://radar.cloudflare.com/zero-wire/iis2bleed-http-sys-over-read) and [.NET Framework flaw lets unauthenticated attackers run code through ASP.NET applications ↗︎](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce).
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
+---|---|---|---|---|---|---
+Cloudflare Free Ruleset| 8f89a098d2044554b8453ed79b19a3c6| N/A| Code Injection - Anomalous URL Path| Block| N/A| Rule description and metadata updated to Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748)
+Cloudflare Free Ruleset| 2d0ca79f0602431aa3ab2a67667b7886| N/A| Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748) - 2| N/A| Block| This is a new detection.
+Cloudflare Free Ruleset| 4d45c43b2bd049d4a21300db0b5dd1c7| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705)| N/A| Block| This is a new detection.
+Cloudflare Free Ruleset| dbddeffcdb404751a17179941cff6050| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705) - 2| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 3b3c51a2e244426bb8fd21cde82384ae| N/A| Code Injection - Anomalous URL Path| Block| N/A| Rule description and metadata updated to Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748)
+Cloudflare Managed Ruleset| 83c84d48d4be4547b0ee99022fb9f299| N/A| Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748) - 2| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 70c6b30ace234f25b223064e19b07483| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705)| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 8e43035051944943a3d4ce0c45fe2401| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705) - 2| N/A| Block| This is a new detection.
+
+
 ## WAF - WAF Release - Scheduled changes for 2026-12-08
 {: #waf-release-2026-12-08-schedule}
 
