@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -220,7 +220,7 @@ CLI examples for the supported destinations:
    :   Example
 
        ```sh
-       ibmcloud cis logpush-job-create 601b728b86e630c744c81740f72570c3 --destination https://logs.example.com?header_Authorization=a64VuywesDu5Aq" --name logpushJobGen --enable true --fields RayID --dataset http_requests --frequency high --instance 1a9174b6-0106-417a-844b-c8eb43a72f63
+       ibmcloud cis logpush-job-create 601b728b86e630c744c81740f72570c3 --destination https://logs.example.com?header_Authorization=a64VuywesDu5Aq --name logpushJobGen --enable true --fields RayID --dataset http_requests --frequency high --instance 1a9174b6-0106-417a-844b-c8eb43a72f63
        ```
        {: pre}
 
@@ -338,7 +338,7 @@ To create a Logpush job to your destination (IBM Cloud Logs, Cloud Object Storag
           "ibmcl": {
              "instance_id": "f8k3309c-585c-4a42-955d-76239cccf8k3",
              "region": "us-south",
-             "api_key": "f8k3NQI22dPwNVCcmS62YFL1tm9vaehY6C9jxdtnf8k3"
+             "api_key": "API_KEY"
           },
           "ibmcl_names": {
              "application_name": "cis-edge-logs",
