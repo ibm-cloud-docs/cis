@@ -12,21 +12,36 @@ Cloudflare Free Ruleset| 8f89a098d2044554b8453ed79b19a3c6| N/A| Code Injection -
 Cloudflare Free Ruleset| 2d0ca79f0602431aa3ab2a67667b7886| N/A| Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748) - 2| N/A| Block| This is a new detection.
 Cloudflare Free Ruleset| 4d45c43b2bd049d4a21300db0b5dd1c7| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705)| N/A| Block| This is a new detection.
 Cloudflare Free Ruleset| dbddeffcdb404751a17179941cff6050| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705) - 2| N/A| Block| This is a new detection.
-Cloudflare Managed Ruleset| 3b3c51a2e244426bb8fd21cde82384ae| N/A| Code Injection - Anomalous URL Path| Block| N/A| Rule description and metadata updated to Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748)
+Cloudflare Managed Ruleset| 3b3c51a2e244426bb8fd21cde82384ae| N/A| Code Injection - Anomalous URL Path| Block| N/A| Rule description and metadata updated to Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748).
 Cloudflare Managed Ruleset| 83c84d48d4be4547b0ee99022fb9f299| N/A| Microsoft ASP.NET - Code Injection - CVE:[CVE-2026-142748 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-142748) - 2| N/A| Block| This is a new detection.
 Cloudflare Managed Ruleset| 70c6b30ace234f25b223064e19b07483| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705)| N/A| Block| This is a new detection.
 Cloudflare Managed Ruleset| 8e43035051944943a3d4ce0c45fe2401| N/A| Microsoft HTTP.sys - Information Disclosure - CVE:[CVE-2026-145705 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145705) - 2| N/A| Block| This is a new detection.
 
 
-## WAF - WAF Release - Scheduled changes for 2026-12-08
-{: #waf-release-2026-12-08-schedule}
+## WAF - WAF Release - 2026-12-09
+{: #waf-release-2026-12-09}
 
-**Published on:** Tue, 01 Dec 2026 00:00:00 GMT
+**Published on:** Wed, 09 Dec 2026 00:00:00 GMT
 
-Announcement Date| Release Date| Release Behavior| Legacy Rule ID| Rule ID| Description| Comments
+This release moves a new detection from Log to Block and merges a beta rule into its original rule.
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
 ---|---|---|---|---|---|---
-2026-12-01| 2026-12-08| Log| N/A| f1a746f1174646a79d25ecddc85ea8a1| Microsoft ASP.NET - Deserialization - CVE:[CVE-2026-131914 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-131914)| This is a new detection.
-2026-12-01| 2026-12-08| Log| N/A| 31b8e329876c46d2a278e2e96f1885f2| Atlassian - Arbitrary File Access - CVE:[CVE-2026-21589 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-21589) - Beta| This rule will be merged into the original rule "Atlassian - Arbitrary File Access - CVE:CVE-2026-21589 ↗︎" (ID: 272b2eec72c04313a6f0da2ee919cd31).
+Cloudflare Managed Ruleset| f1a746f1174646a79d25ecddc85ea8a1| N/A| Microsoft ASP.NET - Deserialization - CVE:[CVE-2026-131914 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-131914)| Log| Block| This is a new detection.
+Cloudflare Managed Ruleset| 31b8e329876c46d2a278e2e96f1885f2| N/A| Atlassian - Arbitrary File Access - CVE:[CVE-2026-21589 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-21589) - Beta| Log| Block| This rule is merged into the original rule "Atlassian - Arbitrary File Access - CVE:[CVE-2026-21589 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-21589)" (ID: 272b2eec72c04313a6f0da2ee919cd31)
+
+## WAF - WAF Release - 2026-12-08 - Emergency
+{: #waf-release-2026-12-08-emergency}
+
+**Published on:** Tue, 08 Dec 2026 00:00:00 GMT
+
+This release includes emergency updates to the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset to address newly discovered vulnerabilities.
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
+---|---|---|---|---|---|---
+Cloudflare Free Ruleset| 8f89a098d2044554b8453ed79b19a3c6| N/A| Code Injection - Anomalous URL Path| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 3b3c51a2e244426bb8fd21cde82384ae| N/A| Code Injection - Anomalous URL Path| Block| N/A| This is a new detection.
+
 
 ## WAF - WAF Release - 2026-12-01
 {: #waf-release-2026-12-01}
