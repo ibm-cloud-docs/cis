@@ -1,15 +1,15 @@
-
+﻿
 ## WAF - WAF Release - 2026-12-11 - Emergency
 {: #waf-release-2026-12-11-emergency}
 
 **Published on:** Fri, 11 Dec 2026 00:00:00 GMT
 
-This release introduces new rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset to cover out of band Microsoft Internet Information Services Remote Code Execution Vulnerability [CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519). Supplementary information around the security advisories covered is available through Zero Wire Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps.
+This release introduces new rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset to cover out of band Microsoft Internet Information Services Remote Code Execution Vulnerability [CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519). Supplementary information around the security advisories covered is available through Zero Wire [Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps ↗︎](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass).
 
 Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
 ---|---|---|---|---|---|---
-Cloudflare Free Ruleset| ...c34e398f| N/A| Microsoft IIS - Auth Bypass - CVE:[CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519)| N/A| Block| This is a new detection.
-Cloudflare Managed Ruleset| ...53d12139| N/A| Microsoft IIS - Auth Bypass - CVE:[CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519)| N/A| Block| This is a new detection.
+Cloudflare Free Ruleset| f48ed0c17c2d47a3b0f97cafc34e398f | N/A| Microsoft IIS - Auth Bypass - CVE:[CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519)| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 9c4b7984adbc4a5782396b3753d12139| N/A| Microsoft IIS - Auth Bypass - CVE:[CVE-2026-105519 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-105519)| N/A| Block| This is a new detection.
 
 
 ## WAF - WAF Release - 2026-12-09 - Emergency
