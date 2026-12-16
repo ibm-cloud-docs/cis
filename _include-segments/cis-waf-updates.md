@@ -1,4 +1,20 @@
 ﻿
+## WAF - WAF Release - 2026-12-15
+{: #waf-release-2026-12-15}
+
+**Published on:** Tue, 15 Dec 2026 00:00:00 GMT
+
+This release introduces new detections and updates to existing production rules (metadata update to older production rules).
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
+---|---|---|---|---|---|---
+Cloudflare Free Ruleset| ed9ff428605646f4a1672ff08a1681fb| N/A| Generic Rules - Authentication Bypass| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - Dev endpoints"
+Cloudflare Free Ruleset| dbf3eed87710452b8eaccb3263c3ebd4| N/A| Anomaly - Embedded Application Request| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - OAuth endpoint"
+Cloudflare Managed Ruleset| ab34e00582934bceaa5239af3f53db3c| N/A| Generic Rules - Authentication Bypass| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - Dev endpoints"
+Cloudflare Managed Ruleset| 09e86df4f32e41269f99fbc936ba9f71| N/A| Anomaly - Embedded Application Request| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - OAuth endpoint"
+Cloudflare Managed Ruleset| ...9e1a4be4| N/A| Generic Rules - Auth Bypass| N/A| Log| This is a new detection.
+
+
 ## WAF - WAF Release - 2026-12-11 - Emergency
 {: #waf-release-2026-12-11-emergency}
 
