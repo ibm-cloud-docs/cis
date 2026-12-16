@@ -75,9 +75,15 @@ toc:
       - topicgroup:
           label: Solution tutorials
           topics:
-          - include: ../solution-tutorials/multi-region-k8s-cis.md
-          - include: ../solution-tutorials/vpc-multi-region.md
-          - include: ../codeengine/deploy-multiple-regions.md
+          - link:
+              label: Resilient and secure multi-region Kubernetes clusters with Cloud Internet Services
+              href: /docs/solution-tutorials?topic=solution-tutorials-multi-region-k8s-cis
+          - link:
+              label: Deploy isolated workloads across multiple locations and zones
+              href: /docs/solution-tutorials?topic=solution-tutorials-vpc-multi-region
+          - link:
+              label: Deploy multiple Code Engine application instances to multiple regions with CIS
+              href: /docs/codeengine?topic=codeengine-deploy-multiple-regions
       - link:
           label: What are computer networking solutions
           href: https://www.ibm.com/think/topics/networking#toc-computer-n-9C7jokVu
