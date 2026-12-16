@@ -12,7 +12,7 @@ Cloudflare Free Ruleset| ed9ff428605646f4a1672ff08a1681fb| N/A| Generic Rules - 
 Cloudflare Free Ruleset| dbf3eed87710452b8eaccb3263c3ebd4| N/A| Anomaly - Embedded Application Request| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - OAuth endpoint"
 Cloudflare Managed Ruleset| ab34e00582934bceaa5239af3f53db3c| N/A| Generic Rules - Authentication Bypass| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - Dev endpoints"
 Cloudflare Managed Ruleset| 09e86df4f32e41269f99fbc936ba9f71| N/A| Anomaly - Embedded Application Request| Block| Block| Rule description and metadata are being updated to "EmDash - Auth Bypass - OAuth endpoint"
-Cloudflare Managed Ruleset| ...9e1a4be4| N/A| Generic Rules - Auth Bypass| N/A| Log| This is a new detection.
+Cloudflare Managed Ruleset| d8583797b9f94722b318a4369e1a4be4| N/A| Generic Rules - Auth Bypass| N/A| Log| This is a new detection.
 
 
 ## WAF - WAF Release - 2026-12-11 - Emergency
