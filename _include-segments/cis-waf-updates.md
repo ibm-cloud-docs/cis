@@ -4,7 +4,7 @@
 
 **Published on:** Thu, 17 Dec 2026 00:00:00 GMT
 
-This release introduces new rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset for PHP [CVE-2026-150728 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150728). Supplementary information around the underlying vulnerability is available through Zero Wire PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release.
+This release introduces new rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset for PHP [CVE-2026-150728 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150728). Supplementary information around the underlying vulnerability is available through Zero Wire [PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release ↗︎](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release).
 
 Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
 ---|---|---|---|---|---|---
