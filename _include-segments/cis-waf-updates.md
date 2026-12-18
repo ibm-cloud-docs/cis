@@ -1,4 +1,17 @@
 ﻿
+## WAF - WAF Release - 2026-12-17 - Emergency
+{: #waf-release-2026-12-17-emergency}
+
+**Published on:** Thu, 17 Dec 2026 00:00:00 GMT
+
+This release introduces new rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset for PHP [CVE-2026-150728 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150728). Supplementary information around the underlying vulnerability is available through Zero Wire [PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release ↗︎](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release).
+
+Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
+---|---|---|---|---|---|---
+Cloudflare Free Ruleset| f10d6c3658e54a548f8ab5c6e13e782e| N/A| PHP - Information Disclosure - CVE:[CVE-2026-150728 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150728)| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 1ab2b52f793a4867902a1feb79d4c0a8| N/A| PHP - Information Disclosure - CVE:[CVE-2026-150728 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150728)| N/A| Block| This is a new detection.
+
+
 ## WAF - WAF Release - 2026-12-15
 {: #waf-release-2026-12-15}
 
