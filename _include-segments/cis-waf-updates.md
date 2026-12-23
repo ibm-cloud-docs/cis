@@ -4,12 +4,12 @@
 
 **Published on:** Fri, 18 Dec 2026 00:00:00 GMT
 
-This release introduces new rules in the Cloudflare Managed Ruleset for Node.js [CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945). Supplementary information around the underlying vulnerability is available through Zero Wire Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code.
+This release introduces new rules in the Cloudflare Managed Ruleset for Node.js [CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945). Supplementary information around the underlying vulnerability is available through Zero Wire [Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code ↗︎](https://radar.cloudflare.com/zero-wire/node-js-26-json-parse-memory-corruption).
 
 Ruleset| Rule ID| Legacy Rule ID| Description| Previous Action| New Action| Comments
 ---|---|---|---|---|---|---
-Cloudflare Managed Ruleset| ...ee639fae| N/A| NodeJS - DoS - CVE:[CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945)| N/A| Block| This is a new detection.
-Cloudflare Managed Ruleset| ...dfed6ed0| N/A| NodeJS - DoS - CVE:[CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945)| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| d4d380bedaf046b38973a613ee639fae| N/A| NodeJS - DoS - CVE:[CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945)| N/A| Block| This is a new detection.
+Cloudflare Managed Ruleset| 5ac5a6afa17c4e3bb49d9f4cdfed6ed0| N/A| NodeJS - DoS - CVE:[CVE-2026-143945 ↗︎](https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143945)| N/A| Block| This is a new detection.
 
 
 ## WAF - WAF Release - 2026-12-17 - Emergency
