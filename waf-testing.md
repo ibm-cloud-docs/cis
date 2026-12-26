@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-26"
 
 keywords: waf
 
@@ -152,4 +152,3 @@ To further enhance protection, consider:
 
 * [Allowlist certain IP addresses](/docs/cis?topic=cis-cis-allowlisted-ip-addresses)
 * [Create custom rules that block traffic from embargoed countries](/docs/cis?topic=cis-adhering-to-embargoed-countries&interface=cli#custom-rules-cli)
-* [Define rate limits](/docs/cis?topic=cis-cis-rate-limiting&interface=ui)

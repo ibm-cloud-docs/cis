@@ -233,16 +233,12 @@ toc:
       - topicgroup:
           label: Working with rate-limiting rules
           topics:
-          - topic: rate-limiting.md
-            navtitle: Configuring rate limiting
           - topic: rate-limit-ruleset.md
             navtitle: Rate-limiting rulesets
       - topicgroup:
           label: Working with legacy firewall rules
           topics:
           - migration-custom-rules.md
-          - topic: firewall-rule.md
-            navtitle: Configuring firewall rules
           - topic: actions.md
             navtitle: Configuring firewall rule actions
           - topic: fields-and-expressions.md

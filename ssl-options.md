@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-26"
 
 keywords:
 
@@ -77,7 +77,7 @@ In this mode, no secure connection exists between your visitors and {{site.data.
 
 Set the minimum TLS version for traffic that tries to connect to your site by selecting one of the versions from the list.
 
-By default, this version is set to `1.2`. Higher TLS versions provide additional security, but might not be supported by all browsers, which might prevent some customers from connecting to your site.
+Select the oldest TLS version your site accepts; connections using earlier versions will be rejected. TLS 1.2 is the default for legacy client compatibility, but TLS 1.3 is strongly recommended for post-quantum (PQ) encryption readiness. Before upgrading, check `ClientSSLProtocol` and `lientRequestUserAgent` in your CIS logs to verify visitor compatibility.
 
    To update the minimum TLS version with the API, see [Update minimum TLS version setting](/docs/apis/cis#update-min-tls-version).
    {: tip}
