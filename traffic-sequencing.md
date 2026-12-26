@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-26"
 
 subcollection: cis
 
@@ -20,13 +20,11 @@ When you work with {{site.data.keyword.cis_short_notm}}, it can sometimes be con
 
 1. [Distributed Denial of Service (DDoS) protection](/docs/cis?topic=cis-about-ddos) - Initial defense to block large-scale attacks.
 1. [URL rewrites](/docs/cis?topic=cis-url-normalization) - Adjustments to incoming URLs before further processing.
-1. [Page rules](/docs/cis?topic=cis-about-firewall-rules) - Custom rules that modify how requests are handled.
 1. [IP firewall rules](/docs/cis?topic=cis-actions) - Filtering based on IP addresses.
 1. [Bot management](/docs/cis?topic=cis-about-bot-mgmt) - Identifies and manages automated traffic.
 1. WAF and custom rules, which generally process in this order:
    1. [Custom rules](/docs/cis?topic=cis-about-waf-custom-rules&interface=ui)
    1. [WAF rules](/docs/cis?topic=cis-cis-ruleset-engine#ruleset-engine-actions)
-   1. [Rate limiting](/docs/cis?topic=cis-cis-rate-limiting)
 
     Based on the actions and priority settings of the rules, steps in the firewall sequence can be bypassed. For example, a firewall rule with an early priority that allows certain traffic is processed first, and then skips over the rest of the rules in the sequence.
     {: note}
